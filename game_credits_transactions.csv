@@ -1,0 +1,1201 @@
+transaction_id,user_id,transaction_date,game_name,platform,credit_package,original_price_php,discount_rate,final_price_php,payment_method,region,transaction_status,user_age,is_repeat_customer
+TXN-000001,USR-2824,2024-04-18,Valorant,iOS,3650,589,0.15,500.65,Credit Card,Region X,Completed,22,False
+TXN-000002,USR-1409,2024-03-20,Roblox,iOS,4500,99,0.05,94.05,Convenience Store,Region XI,Completed,45,False
+TXN-000003,USR-5506,2024-12-02,Mobile Legends,Console,86,29,0.15,24.65,Debit Card,Region XI,Completed,19,True
+TXN-000004,USR-5012,2024-09-03,Clash of Clans,PC,500,49,0.0,49.0,Credit Card,Region VII,Completed,21,True
+TXN-000005,USR-4657,2024-04-24,Clash of Clans,Android,5000,499,0.15,424.15,Bank Transfer,Region I,Completed,27,False
+TXN-000006,USR-3286,2024-02-25,Call of Duty Mobile,iOS,80,49,0.15,41.65,Convenience Store,Region X,Completed,36,False
+TXN-000007,USR-2679,2024-06-28,Genshin Impact,iOS,60,79,0.1,71.1,Bank Transfer,Region VII,Completed,37,False
+TXN-000008,USR-9935,2024-10-11,Free Fire,iOS,140,59,0.1,53.1,GCash,Region I,Completed,41,True
+TXN-000009,USR-2424,2024-07-07,Free Fire,iOS,5600,2299,0.0,2299.0,Credit Card,Region XI,Pending,45,False
+TXN-000010,USR-7912,2024-02-28,Valorant,Console,3650,589,0.05,559.55,Credit Card,Region X,Completed,25,False
+TXN-000011,USR-1520,2024-05-22,Valorant,iOS,3650,589,0.0,589.0,Convenience Store,Region VII,Failed,38,True
+TXN-000012,USR-1488,2024-10-20,Clash of Clans,Console,20000,1999,0.0,1999.0,Credit Card,Region III,Failed,25,True
+TXN-000013,USR-2535,2024-04-25,Genshin Impact,Console,1980,2199,0.0,2199.0,Maya,NCR,Completed,17,False
+TXN-000014,USR-4582,2024-08-07,Clash of Clans,PC,20000,1999,0.0,1999.0,Debit Card,Region IV-A,Completed,30,True
+TXN-000015,USR-4811,2024-10-14,Call of Duty Mobile,Console,8000,4299,0.1,3869.1,Debit Card,Region VII,Completed,40,True
+TXN-000016,USR-9279,2024-11-14,Clash of Clans,Android,10000,999,0.15,849.15,Bank Transfer,Region III,Completed,23,False
+TXN-000017,USR-1434,2024-11-10,Call of Duty Mobile,iOS,8000,4299,0.05,4084.05,Bank Transfer,NCR,Completed,32,False
+TXN-000018,USR-4257,2024-12-11,Mobile Legends,PC,706,219,0.0,219.0,Debit Card,Region XI,Failed,19,True
+TXN-000019,USR-9928,2024-11-25,Clash of Clans,Console,2500,249,0.05,236.55,Convenience Store,Region VI,Completed,22,True
+TXN-000020,USR-7873,2024-10-12,PUBG Mobile,iOS,3000,499,0.0,499.0,Maya,Region III,Refunded,42,False
+TXN-000021,USR-4611,2024-01-14,Free Fire,PC,2180,899,0.15,764.15,GCash,Region IV-A,Completed,19,True
+TXN-000022,USR-8359,2024-11-07,PUBG Mobile,PC,600,99,0.15,84.15,Convenience Store,Region XI,Refunded,20,False
+TXN-000023,USR-5557,2024-12-02,Mobile Legends,Android,5000,499,0.05,474.05,Credit Card,Region I,Refunded,28,False
+TXN-000024,USR-1106,2024-12-21,Clash of Clans,iOS,20000,1999,0.0,1999.0,GCash,Region VII,Pending,14,False
+TXN-000025,USR-3615,2024-05-16,Call of Duty Mobile,Console,8000,4299,0.0,4299.0,Bank Transfer,Region VI,Completed,42,True
+TXN-000026,USR-7924,2024-01-15,Free Fire,iOS,5600,2299,0.05,2184.05,Debit Card,Region IV-A,Failed,24,True
+TXN-000027,USR-6574,2024-04-02,Clash of Clans,iOS,5000,499,0.0,499.0,Maya,Region VI,Completed,30,False
+TXN-000028,USR-5552,2024-05-19,PUBG Mobile,PC,600,99,0.05,94.05,Debit Card,Region VI,Pending,14,False
+TXN-000029,USR-3547,2024-12-25,PUBG Mobile,iOS,60,79,0.0,79.0,GCash,Region XI,Refunded,43,False
+TXN-000030,USR-4527,2024-06-07,Clash of Clans,Android,1200,119,0.05,113.05,Debit Card,Region VI,Failed,41,True
+TXN-000031,USR-6514,2024-06-22,Call of Duty Mobile,Console,400,219,0.0,219.0,Bank Transfer,Region XI,Completed,35,True
+TXN-000032,USR-2674,2024-06-28,Valorant,Android,475,79,0.0,79.0,Convenience Store,Region III,Refunded,29,False
+TXN-000033,USR-2519,2024-01-04,Call of Duty Mobile,PC,400,219,0.0,219.0,GCash,Region X,Completed,20,False
+TXN-000034,USR-7224,2024-04-02,Call of Duty Mobile,iOS,80,49,0.1,44.1,Debit Card,Region VII,Completed,18,False
+TXN-000035,USR-2584,2024-03-14,Free Fire,Console,70,29,0.05,27.55,Bank Transfer,Region III,Pending,35,True
+TXN-000036,USR-6881,2024-10-16,Call of Duty Mobile,PC,8000,4299,0.15,3654.15,GCash,Region I,Pending,40,False
+TXN-000037,USR-6635,2024-12-02,Free Fire,PC,140,59,0.0,59.0,Convenience Store,Region I,Refunded,26,False
+TXN-000038,USR-5333,2024-07-24,Free Fire,Android,70,29,0.15,24.65,GCash,Region VI,Refunded,22,True
+TXN-000039,USR-1711,2024-02-05,Clash of Clans,Console,1200,119,0.0,119.0,Debit Card,Region III,Completed,38,True
+TXN-000040,USR-8527,2024-03-13,PUBG Mobile,Android,1500,249,0.0,249.0,Debit Card,NCR,Failed,45,False
+TXN-000041,USR-9785,2024-11-20,Mobile Legends,Android,5000,499,0.0,499.0,GCash,Region I,Pending,40,False
+TXN-000042,USR-3045,2024-01-16,Valorant,Android,1000,159,0.0,159.0,Maya,Region XI,Pending,45,False
+TXN-000043,USR-7201,2024-02-16,Roblox,Android,10000,999,0.0,999.0,Credit Card,Region VI,Pending,34,False
+TXN-000044,USR-2291,2024-09-28,Clash of Clans,iOS,1200,119,0.05,113.05,Bank Transfer,Region XI,Completed,16,False
+TXN-000045,USR-5803,2024-04-20,Clash of Clans,Android,5000,499,0.15,424.15,Convenience Store,Region I,Refunded,41,False
+TXN-000046,USR-6925,2024-07-11,Free Fire,iOS,5600,2299,0.1,2069.1,Credit Card,Region IV-A,Completed,30,False
+TXN-000047,USR-4150,2024-08-02,Mobile Legends,iOS,2195,649,0.0,649.0,GCash,Region I,Completed,36,False
+TXN-000048,USR-2139,2024-08-20,Roblox,iOS,400,219,0.0,219.0,Convenience Store,Region XI,Failed,19,False
+TXN-000049,USR-1750,2024-06-23,Call of Duty Mobile,Console,80,49,0.0,49.0,Debit Card,Region IV-A,Failed,16,False
+TXN-000050,USR-4733,2024-03-21,Valorant,PC,2050,329,0.0,329.0,Maya,Region III,Completed,37,False
+TXN-000051,USR-5741,2024-07-08,PUBG Mobile,Android,1500,249,0.05,236.55,Bank Transfer,NCR,Refunded,40,False
+TXN-000052,USR-2307,2024-06-08,Free Fire,iOS,140,59,0.0,59.0,Maya,Region III,Completed,25,False
+TXN-000053,USR-4814,2024-06-15,Mobile Legends,iOS,706,219,0.05,208.05,GCash,NCR,Completed,31,False
+TXN-000054,USR-2654,2024-10-17,Call of Duty Mobile,Console,2000,1099,0.15,934.15,Maya,Region VII,Pending,25,True
+TXN-000055,USR-7227,2024-11-01,Roblox,iOS,80,49,0.05,46.55,GCash,Region VII,Completed,38,True
+TXN-000056,USR-5554,2024-02-13,PUBG Mobile,PC,60,79,0.0,79.0,Maya,Region I,Pending,24,False
+TXN-000057,USR-8428,2024-01-27,PUBG Mobile,iOS,300,329,0.15,279.65,Convenience Store,Region VII,Completed,30,True
+TXN-000058,USR-6977,2024-03-20,Free Fire,Console,140,59,0.1,53.1,Maya,Region IV-A,Completed,44,True
+TXN-000059,USR-3664,2024-03-21,Clash of Clans,iOS,20000,1999,0.0,1999.0,Credit Card,Region III,Pending,40,False
+TXN-000060,USR-7065,2024-11-12,Free Fire,Console,5600,2299,0.15,1954.15,GCash,Region X,Completed,19,True
+TXN-000061,USR-6820,2024-01-26,Clash of Clans,Android,5000,499,0.0,499.0,Maya,NCR,Completed,16,False
+TXN-000062,USR-4432,2024-12-11,Roblox,Android,1700,99,0.1,89.1,Debit Card,Region X,Pending,28,True
+TXN-000063,USR-5374,2024-02-11,Roblox,Android,1700,99,0.0,99.0,GCash,Region IV-A,Completed,20,False
+TXN-000064,USR-2169,2024-05-19,PUBG Mobile,Console,60,79,0.05,75.05,Convenience Store,Region III,Refunded,27,False
+TXN-000065,USR-3803,2024-08-14,PUBG Mobile,Console,1500,249,0.05,236.55,Debit Card,Region VII,Completed,20,True
+TXN-000066,USR-9751,2024-12-04,Free Fire,Android,2180,899,0.0,899.0,Credit Card,NCR,Failed,16,True
+TXN-000067,USR-5010,2024-08-05,Clash of Clans,Android,1200,119,0.0,119.0,GCash,NCR,Completed,15,False
+TXN-000068,USR-3677,2024-09-05,Clash of Clans,Android,1200,119,0.0,119.0,Bank Transfer,NCR,Completed,30,False
+TXN-000069,USR-8573,2024-11-06,Roblox,Android,800,429,0.15,364.65,GCash,Region III,Completed,28,False
+TXN-000070,USR-7216,2024-08-14,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,GCash,Region VII,Refunded,17,False
+TXN-000071,USR-5422,2024-07-31,Genshin Impact,PC,1980,2199,0.0,2199.0,Bank Transfer,Region VI,Refunded,19,False
+TXN-000072,USR-4598,2024-05-19,Roblox,Console,80,49,0.0,49.0,Convenience Store,Region VII,Refunded,30,False
+TXN-000073,USR-6313,2024-04-20,Roblox,Console,800,429,0.0,429.0,Debit Card,Region IV-A,Completed,27,False
+TXN-000074,USR-1916,2024-09-19,Valorant,PC,475,79,0.0,79.0,Maya,Region I,Failed,38,False
+TXN-000075,USR-4752,2024-02-28,Free Fire,iOS,70,29,0.0,29.0,Convenience Store,NCR,Failed,38,False
+TXN-000076,USR-1525,2024-06-25,Valorant,Android,11000,1749,0.15,1486.65,Convenience Store,NCR,Completed,38,False
+TXN-000077,USR-6168,2024-08-08,Roblox,Android,10000,999,0.1,899.1,Credit Card,Region VI,Completed,19,False
+TXN-000078,USR-7572,2024-02-26,Mobile Legends,Console,706,219,0.0,219.0,GCash,Region III,Pending,27,False
+TXN-000079,USR-5386,2024-05-25,Genshin Impact,Android,1980,2199,0.0,2199.0,GCash,Region IV-A,Pending,30,False
+TXN-000080,USR-2084,2024-12-13,Valorant,PC,3650,589,0.0,589.0,Maya,Region VII,Failed,44,True
+TXN-000081,USR-4456,2024-12-13,Call of Duty Mobile,Console,8000,4299,0.1,3869.1,Credit Card,Region XI,Refunded,26,True
+TXN-000082,USR-6155,2024-10-30,Roblox,PC,4500,99,0.15,84.15,Maya,Region III,Pending,23,True
+TXN-000083,USR-4483,2024-09-06,Valorant,PC,5350,849,0.0,849.0,Maya,Region X,Failed,26,True
+TXN-000084,USR-9179,2024-09-26,Call of Duty Mobile,iOS,8000,4299,0.15,3654.15,Convenience Store,Region IV-A,Completed,35,True
+TXN-000085,USR-7482,2024-12-07,Genshin Impact,Console,3280,3299,0.0,3299.0,Debit Card,Region VII,Completed,31,True
+TXN-000086,USR-8517,2024-06-06,Free Fire,Console,355,149,0.0,149.0,Convenience Store,NCR,Pending,31,False
+TXN-000087,USR-3340,2024-01-24,Roblox,iOS,80,49,0.0,49.0,Debit Card,Region X,Completed,13,True
+TXN-000088,USR-5339,2024-04-22,Free Fire,Android,720,299,0.05,284.05,GCash,Region I,Completed,19,True
+TXN-000089,USR-3287,2024-07-21,Free Fire,iOS,720,299,0.1,269.1,Convenience Store,Region VII,Completed,24,True
+TXN-000090,USR-5040,2024-11-02,PUBG Mobile,PC,1500,249,0.05,236.55,Maya,Region X,Completed,45,False
+TXN-000091,USR-9830,2024-01-29,Free Fire,PC,2180,899,0.0,899.0,Credit Card,Region III,Pending,43,True
+TXN-000092,USR-5304,2024-01-04,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,Debit Card,Region X,Failed,32,False
+TXN-000093,USR-8019,2024-04-14,Mobile Legends,Android,5000,499,0.0,499.0,Maya,Region III,Completed,28,True
+TXN-000094,USR-7543,2024-06-03,Call of Duty Mobile,Console,4000,2149,0.05,2041.55,Bank Transfer,Region I,Completed,23,True
+TXN-000095,USR-6930,2024-04-18,Call of Duty Mobile,Console,8000,4299,0.0,4299.0,Bank Transfer,NCR,Refunded,33,True
+TXN-000096,USR-4593,2024-03-11,Roblox,Console,1700,99,0.0,99.0,Debit Card,Region I,Completed,17,False
+TXN-000097,USR-3266,2024-05-10,Call of Duty Mobile,PC,400,219,0.0,219.0,Bank Transfer,Region III,Refunded,23,False
+TXN-000098,USR-9348,2024-05-28,Genshin Impact,PC,6480,6499,0.1,5849.1,Bank Transfer,Region VII,Failed,24,False
+TXN-000099,USR-9085,2024-06-16,Genshin Impact,iOS,60,79,0.15,67.15,Debit Card,Region X,Completed,34,False
+TXN-000100,USR-2489,2024-03-02,Mobile Legends,PC,2195,649,0.0,649.0,Credit Card,Region X,Completed,42,False
+TXN-000101,USR-1771,2024-01-04,Call of Duty Mobile,iOS,80,49,0.15,41.65,Debit Card,Region III,Pending,22,False
+TXN-000102,USR-2796,2024-09-11,Genshin Impact,iOS,1980,2199,0.1,1979.1,Maya,Region I,Completed,13,False
+TXN-000103,USR-3504,2024-08-08,Roblox,iOS,4500,99,0.0,99.0,GCash,Region I,Completed,43,False
+TXN-000104,USR-3621,2024-03-30,PUBG Mobile,iOS,600,99,0.0,99.0,GCash,Region XI,Completed,40,True
+TXN-000105,USR-7916,2024-03-07,Mobile Legends,iOS,2195,649,0.0,649.0,GCash,NCR,Failed,34,True
+TXN-000106,USR-2040,2024-07-13,Call of Duty Mobile,PC,80,49,0.0,49.0,Bank Transfer,Region VII,Completed,14,False
+TXN-000107,USR-7304,2024-09-29,Roblox,Console,800,429,0.1,386.1,Bank Transfer,Region IV-A,Completed,24,False
+TXN-000108,USR-7252,2024-12-26,Mobile Legends,PC,5000,499,0.0,499.0,Credit Card,Region IV-A,Completed,29,False
+TXN-000109,USR-8668,2024-04-27,Mobile Legends,Android,706,219,0.0,219.0,GCash,NCR,Completed,17,False
+TXN-000110,USR-9669,2024-09-13,PUBG Mobile,PC,1500,249,0.1,224.1,Bank Transfer,Region I,Pending,23,False
+TXN-000111,USR-5119,2024-10-13,Roblox,Android,80,49,0.05,46.55,GCash,Region X,Completed,13,False
+TXN-000112,USR-1188,2024-12-08,Valorant,Android,3650,589,0.0,589.0,Credit Card,Region III,Pending,35,False
+TXN-000113,USR-2876,2024-06-30,Free Fire,Console,2180,899,0.0,899.0,Maya,Region VII,Completed,43,False
+TXN-000114,USR-9797,2024-02-06,Free Fire,Console,5600,2299,0.0,2299.0,Maya,NCR,Completed,13,False
+TXN-000115,USR-5371,2024-07-22,Clash of Clans,iOS,2500,249,0.0,249.0,Debit Card,Region VI,Refunded,44,False
+TXN-000116,USR-6573,2024-01-22,Genshin Impact,iOS,1980,2199,0.0,2199.0,Bank Transfer,Region XI,Completed,28,False
+TXN-000117,USR-2827,2024-08-11,Clash of Clans,Android,20000,1999,0.05,1899.05,Credit Card,Region VII,Pending,43,True
+TXN-000118,USR-5808,2024-01-10,Free Fire,Android,720,299,0.05,284.05,GCash,Region III,Completed,20,False
+TXN-000119,USR-8123,2024-08-23,Free Fire,iOS,70,29,0.0,29.0,GCash,Region X,Pending,15,True
+TXN-000120,USR-3591,2024-02-09,Valorant,iOS,1000,159,0.0,159.0,Debit Card,Region XI,Completed,14,True
+TXN-000121,USR-8433,2024-06-09,Valorant,Console,2050,329,0.15,279.65,GCash,Region I,Refunded,31,False
+TXN-000122,USR-1053,2024-10-21,PUBG Mobile,iOS,6000,999,0.0,999.0,GCash,Region I,Failed,27,False
+TXN-000123,USR-5315,2024-08-07,Clash of Clans,PC,1200,119,0.0,119.0,Debit Card,Region III,Completed,45,False
+TXN-000124,USR-9201,2024-10-20,Valorant,PC,3650,589,0.15,500.65,GCash,Region VI,Failed,23,True
+TXN-000125,USR-3927,2024-07-26,Valorant,Console,2050,329,0.05,312.55,Maya,Region III,Completed,22,False
+TXN-000126,USR-9317,2024-12-29,Call of Duty Mobile,Console,2000,1099,0.15,934.15,Credit Card,Region VII,Completed,19,False
+TXN-000127,USR-2743,2024-11-23,Free Fire,iOS,140,59,0.15,50.15,Debit Card,Region I,Refunded,19,False
+TXN-000128,USR-5889,2024-08-01,Genshin Impact,PC,3280,3299,0.0,3299.0,Credit Card,Region IV-A,Completed,32,False
+TXN-000129,USR-9317,2024-05-28,Genshin Impact,PC,300,329,0.05,312.55,Convenience Store,Region X,Completed,34,False
+TXN-000130,USR-4258,2024-02-28,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,Bank Transfer,Region VI,Pending,41,False
+TXN-000131,USR-3504,2024-07-26,Valorant,iOS,11000,1749,0.0,1749.0,Maya,NCR,Completed,44,False
+TXN-000132,USR-7126,2024-01-11,Genshin Impact,Console,980,1099,0.0,1099.0,GCash,Region IV-A,Refunded,35,True
+TXN-000133,USR-3646,2024-06-15,Genshin Impact,iOS,3280,3299,0.0,3299.0,Maya,Region III,Failed,29,False
+TXN-000134,USR-9837,2024-03-28,Clash of Clans,iOS,20000,1999,0.0,1999.0,Maya,Region XI,Completed,44,False
+TXN-000135,USR-9689,2024-11-12,Call of Duty Mobile,Android,8000,4299,0.0,4299.0,Credit Card,NCR,Completed,29,False
+TXN-000136,USR-1009,2024-08-23,PUBG Mobile,PC,1500,249,0.0,249.0,Maya,Region VII,Failed,36,False
+TXN-000137,USR-6310,2024-12-19,Valorant,PC,1000,159,0.1,143.1,Bank Transfer,Region IV-A,Completed,42,True
+TXN-000138,USR-9005,2024-07-04,PUBG Mobile,iOS,600,99,0.0,99.0,GCash,Region XI,Completed,13,True
+TXN-000139,USR-1319,2024-02-15,Genshin Impact,iOS,6480,6499,0.0,6499.0,Debit Card,Region I,Completed,35,False
+TXN-000140,USR-2832,2024-08-11,Free Fire,PC,5600,2299,0.0,2299.0,GCash,Region IV-A,Completed,32,False
+TXN-000141,USR-6947,2024-02-24,Genshin Impact,PC,1980,2199,0.0,2199.0,Credit Card,Region X,Failed,34,False
+TXN-000142,USR-6038,2024-05-04,Mobile Legends,PC,706,219,0.0,219.0,Maya,Region I,Pending,43,False
+TXN-000143,USR-4923,2024-08-11,PUBG Mobile,Console,6000,999,0.1,899.1,Debit Card,NCR,Completed,20,False
+TXN-000144,USR-1949,2024-10-28,Valorant,Console,11000,1749,0.0,1749.0,Maya,Region VII,Pending,30,False
+TXN-000145,USR-4946,2024-07-24,Mobile Legends,Console,5000,499,0.0,499.0,Credit Card,Region I,Refunded,14,True
+TXN-000146,USR-2290,2024-09-25,Roblox,PC,800,429,0.05,407.55,Credit Card,Region IV-A,Completed,22,False
+TXN-000147,USR-2403,2024-02-10,Roblox,Android,1700,99,0.1,89.1,Maya,NCR,Refunded,39,False
+TXN-000148,USR-8962,2024-07-21,Valorant,Android,1000,159,0.0,159.0,Credit Card,Region I,Pending,27,True
+TXN-000149,USR-2133,2024-06-07,Genshin Impact,Console,3280,3299,0.1,2969.1,Maya,Region XI,Completed,22,False
+TXN-000150,USR-9727,2024-06-22,Free Fire,iOS,140,59,0.0,59.0,Credit Card,Region XI,Completed,35,False
+TXN-000151,USR-3060,2024-04-23,Free Fire,Console,355,149,0.15,126.65,GCash,Region VII,Failed,44,True
+TXN-000152,USR-3103,2024-06-19,Roblox,iOS,10000,999,0.05,949.05,Debit Card,Region XI,Completed,14,False
+TXN-000153,USR-8787,2024-03-27,Free Fire,PC,5600,2299,0.0,2299.0,Maya,Region XI,Completed,28,True
+TXN-000154,USR-3705,2024-02-09,Roblox,iOS,80,49,0.15,41.65,GCash,Region IV-A,Failed,40,True
+TXN-000155,USR-5342,2024-09-18,Clash of Clans,Android,20000,1999,0.15,1699.15,Credit Card,Region VII,Refunded,36,False
+TXN-000156,USR-9645,2024-11-20,Genshin Impact,Android,1980,2199,0.0,2199.0,Credit Card,Region VI,Completed,26,False
+TXN-000157,USR-7932,2024-02-28,PUBG Mobile,PC,300,329,0.1,296.1,Convenience Store,Region XI,Refunded,18,False
+TXN-000158,USR-4470,2024-09-28,Call of Duty Mobile,PC,400,219,0.0,219.0,Maya,Region VI,Completed,25,True
+TXN-000159,USR-9835,2024-09-18,Valorant,PC,1000,159,0.0,159.0,Maya,Region III,Pending,37,True
+TXN-000160,USR-4295,2024-04-09,Valorant,iOS,1000,159,0.0,159.0,GCash,Region XI,Completed,19,False
+TXN-000161,USR-6107,2024-06-27,Call of Duty Mobile,Android,4000,2149,0.0,2149.0,Convenience Store,Region VII,Pending,30,False
+TXN-000162,USR-7537,2024-06-28,Valorant,Android,3650,589,0.05,559.55,Bank Transfer,Region VI,Failed,41,False
+TXN-000163,USR-7118,2024-11-26,Genshin Impact,PC,60,79,0.15,67.15,Bank Transfer,Region XI,Failed,24,True
+TXN-000164,USR-8177,2024-03-16,Free Fire,PC,720,299,0.0,299.0,Debit Card,Region VII,Completed,29,False
+TXN-000165,USR-9479,2024-04-30,Roblox,iOS,1700,99,0.0,99.0,Debit Card,Region VI,Refunded,35,False
+TXN-000166,USR-8397,2024-02-22,Free Fire,Console,355,149,0.15,126.65,Maya,Region XI,Pending,34,False
+TXN-000167,USR-2982,2024-03-15,Clash of Clans,Android,1200,119,0.0,119.0,Credit Card,Region I,Pending,38,True
+TXN-000168,USR-5061,2024-05-11,Clash of Clans,Console,1200,119,0.0,119.0,Debit Card,Region X,Completed,39,False
+TXN-000169,USR-4681,2024-04-11,Clash of Clans,iOS,10000,999,0.0,999.0,Bank Transfer,Region XI,Refunded,30,False
+TXN-000170,USR-2049,2024-03-29,Roblox,Console,80,49,0.15,41.65,Maya,Region IV-A,Completed,32,True
+TXN-000171,USR-6539,2024-11-04,PUBG Mobile,Console,60,79,0.0,79.0,Credit Card,Region XI,Completed,25,False
+TXN-000172,USR-1344,2024-03-19,Mobile Legends,Console,257,79,0.0,79.0,Credit Card,Region IV-A,Refunded,15,False
+TXN-000173,USR-4770,2024-12-01,PUBG Mobile,Android,600,99,0.0,99.0,GCash,NCR,Failed,34,False
+TXN-000174,USR-4608,2024-02-08,Mobile Legends,Console,257,79,0.05,75.05,Credit Card,Region X,Refunded,20,False
+TXN-000175,USR-1117,2024-03-31,Mobile Legends,Android,5000,499,0.05,474.05,Bank Transfer,Region VI,Completed,40,False
+TXN-000176,USR-2163,2024-11-17,Free Fire,Android,140,59,0.15,50.15,Maya,Region III,Completed,42,True
+TXN-000177,USR-1964,2024-09-09,Valorant,iOS,1000,159,0.05,151.05,Credit Card,Region I,Completed,35,False
+TXN-000178,USR-4750,2024-08-25,Mobile Legends,Console,2195,649,0.0,649.0,Maya,Region VI,Completed,31,False
+TXN-000179,USR-2104,2024-10-15,Free Fire,iOS,70,29,0.0,29.0,Bank Transfer,Region III,Completed,20,False
+TXN-000180,USR-1514,2024-10-23,Free Fire,Android,70,29,0.1,26.1,Bank Transfer,Region IV-A,Failed,13,False
+TXN-000181,USR-6413,2024-08-17,Call of Duty Mobile,iOS,800,429,0.05,407.55,Bank Transfer,Region VII,Refunded,44,False
+TXN-000182,USR-2160,2024-12-14,Mobile Legends,Android,706,219,0.15,186.15,Bank Transfer,Region IV-A,Completed,22,True
+TXN-000183,USR-9423,2024-10-16,Valorant,Console,475,79,0.0,79.0,Credit Card,NCR,Completed,42,False
+TXN-000184,USR-4899,2024-11-25,Clash of Clans,PC,10000,999,0.0,999.0,GCash,Region I,Completed,22,True
+TXN-000185,USR-5562,2024-11-21,Clash of Clans,Android,1200,119,0.0,119.0,Bank Transfer,NCR,Completed,31,False
+TXN-000186,USR-8953,2024-11-15,Valorant,Console,475,79,0.0,79.0,Convenience Store,Region X,Completed,23,False
+TXN-000187,USR-4510,2024-06-14,Mobile Legends,Console,2195,649,0.0,649.0,Debit Card,Region III,Completed,32,False
+TXN-000188,USR-9834,2024-11-17,Roblox,Android,400,219,0.0,219.0,Credit Card,NCR,Refunded,44,False
+TXN-000189,USR-3167,2024-06-10,Call of Duty Mobile,iOS,2000,1099,0.05,1044.05,Credit Card,NCR,Completed,31,False
+TXN-000190,USR-8744,2024-03-18,Mobile Legends,iOS,257,79,0.0,79.0,Convenience Store,Region III,Refunded,17,False
+TXN-000191,USR-4981,2024-08-13,Valorant,iOS,2050,329,0.0,329.0,Convenience Store,NCR,Completed,31,True
+TXN-000192,USR-8749,2024-02-04,Roblox,iOS,800,429,0.05,407.55,GCash,Region I,Completed,13,False
+TXN-000193,USR-7669,2024-08-28,Genshin Impact,Android,60,79,0.05,75.05,Credit Card,Region VII,Completed,42,False
+TXN-000194,USR-4119,2024-08-14,Roblox,PC,4500,99,0.05,94.05,GCash,Region VII,Failed,15,False
+TXN-000195,USR-2545,2024-11-19,Valorant,PC,2050,329,0.15,279.65,Convenience Store,Region XI,Refunded,26,False
+TXN-000196,USR-2588,2024-06-04,Call of Duty Mobile,Console,400,219,0.05,208.05,Convenience Store,Region XI,Completed,31,True
+TXN-000197,USR-8062,2024-05-20,Clash of Clans,Console,20000,1999,0.1,1799.1,Credit Card,NCR,Completed,20,True
+TXN-000198,USR-6804,2024-10-29,Free Fire,Console,2180,899,0.15,764.15,Maya,Region III,Completed,16,False
+TXN-000199,USR-7939,2024-01-29,Clash of Clans,PC,10000,999,0.0,999.0,Credit Card,Region I,Completed,44,True
+TXN-000200,USR-7735,2024-06-29,Roblox,Android,10000,999,0.0,999.0,Maya,NCR,Pending,32,False
+TXN-000201,USR-8651,2024-09-16,Free Fire,Android,70,29,0.15,24.65,Bank Transfer,Region X,Failed,13,False
+TXN-000202,USR-1887,2024-02-07,Roblox,PC,10000,999,0.0,999.0,GCash,Region I,Completed,40,True
+TXN-000203,USR-2612,2024-06-07,Genshin Impact,Android,60,79,0.05,75.05,Convenience Store,Region X,Completed,35,False
+TXN-000204,USR-1993,2024-08-24,Genshin Impact,Console,1980,2199,0.05,2089.05,GCash,Region VI,Refunded,13,False
+TXN-000205,USR-7596,2024-08-19,PUBG Mobile,iOS,1500,249,0.1,224.1,Credit Card,Region VII,Completed,16,True
+TXN-000206,USR-6559,2024-01-20,Mobile Legends,Android,86,29,0.05,27.55,Debit Card,Region I,Refunded,29,True
+TXN-000207,USR-2790,2024-01-30,Clash of Clans,PC,500,49,0.1,44.1,Debit Card,Region IV-A,Completed,21,True
+TXN-000208,USR-5073,2024-07-07,Call of Duty Mobile,iOS,4000,2149,0.1,1934.1,Bank Transfer,Region I,Completed,35,False
+TXN-000209,USR-4139,2024-05-26,Free Fire,Android,2180,899,0.05,854.05,Credit Card,Region X,Completed,31,True
+TXN-000210,USR-4116,2024-02-09,Valorant,Android,475,79,0.1,71.1,GCash,Region VI,Completed,45,True
+TXN-000211,USR-9786,2024-11-26,Genshin Impact,Console,3280,3299,0.1,2969.1,Convenience Store,Region VI,Refunded,22,False
+TXN-000212,USR-8350,2024-02-16,PUBG Mobile,iOS,60,79,0.0,79.0,Maya,NCR,Pending,18,False
+TXN-000213,USR-3296,2024-11-10,Mobile Legends,PC,2195,649,0.05,616.55,Bank Transfer,Region XI,Failed,30,False
+TXN-000214,USR-7912,2024-10-31,Clash of Clans,PC,500,49,0.0,49.0,Debit Card,Region XI,Completed,22,True
+TXN-000215,USR-4006,2024-09-16,Valorant,iOS,1000,159,0.1,143.1,Convenience Store,Region I,Completed,25,False
+TXN-000216,USR-5563,2024-07-15,Mobile Legends,PC,5000,499,0.15,424.15,GCash,Region VI,Failed,40,True
+TXN-000217,USR-8579,2024-08-24,Call of Duty Mobile,Android,80,49,0.05,46.55,Debit Card,NCR,Failed,18,False
+TXN-000218,USR-5092,2024-10-24,Call of Duty Mobile,Console,400,219,0.1,197.1,Credit Card,Region III,Failed,31,False
+TXN-000219,USR-2235,2024-10-10,Call of Duty Mobile,iOS,800,429,0.1,386.1,Convenience Store,Region XI,Failed,27,True
+TXN-000220,USR-8260,2024-01-22,Valorant,Console,1000,159,0.15,135.15,Debit Card,NCR,Completed,15,False
+TXN-000221,USR-2604,2024-08-18,Valorant,Android,11000,1749,0.15,1486.65,Maya,Region III,Refunded,43,False
+TXN-000222,USR-1828,2024-10-19,Mobile Legends,Console,257,79,0.0,79.0,Convenience Store,Region VII,Completed,35,False
+TXN-000223,USR-9856,2024-11-29,PUBG Mobile,Console,6000,999,0.15,849.15,Convenience Store,Region III,Failed,28,True
+TXN-000224,USR-1241,2024-04-06,Valorant,Android,3650,589,0.0,589.0,Debit Card,Region I,Completed,37,False
+TXN-000225,USR-2528,2024-06-13,Genshin Impact,Android,3280,3299,0.0,3299.0,Debit Card,Region XI,Completed,40,False
+TXN-000226,USR-4872,2024-11-05,Clash of Clans,Console,5000,499,0.0,499.0,Maya,Region X,Completed,38,False
+TXN-000227,USR-3724,2024-08-31,Clash of Clans,Android,20000,1999,0.0,1999.0,Convenience Store,Region XI,Completed,19,False
+TXN-000228,USR-7658,2024-09-13,Clash of Clans,Android,500,49,0.0,49.0,Debit Card,Region XI,Pending,29,True
+TXN-000229,USR-8956,2024-03-18,Clash of Clans,PC,1200,119,0.0,119.0,Credit Card,Region I,Completed,32,False
+TXN-000230,USR-8886,2024-02-01,Free Fire,Android,5600,2299,0.0,2299.0,Bank Transfer,Region VI,Completed,32,False
+TXN-000231,USR-4502,2024-08-18,Clash of Clans,PC,2500,249,0.1,224.1,Debit Card,Region XI,Completed,24,False
+TXN-000232,USR-7570,2024-02-22,Valorant,Console,2050,329,0.05,312.55,Bank Transfer,Region I,Completed,40,False
+TXN-000233,USR-1960,2024-06-24,Roblox,iOS,400,219,0.0,219.0,Credit Card,Region I,Refunded,33,True
+TXN-000234,USR-3697,2024-12-31,Genshin Impact,PC,60,79,0.0,79.0,GCash,Region VII,Refunded,21,False
+TXN-000235,USR-7209,2024-02-13,Clash of Clans,Console,1200,119,0.0,119.0,Credit Card,NCR,Completed,25,False
+TXN-000236,USR-1035,2024-09-15,Valorant,PC,3650,589,0.0,589.0,Credit Card,Region VI,Pending,29,False
+TXN-000237,USR-7396,2024-11-26,Genshin Impact,PC,1980,2199,0.0,2199.0,GCash,Region XI,Completed,21,False
+TXN-000238,USR-5345,2024-03-29,Roblox,Android,80,49,0.0,49.0,Credit Card,Region XI,Pending,39,False
+TXN-000239,USR-8454,2024-01-21,Valorant,Android,1000,159,0.0,159.0,Debit Card,Region I,Failed,25,True
+TXN-000240,USR-5673,2024-05-06,Free Fire,Console,720,299,0.05,284.05,Convenience Store,Region XI,Refunded,32,True
+TXN-000241,USR-7930,2024-12-28,PUBG Mobile,Android,600,99,0.0,99.0,Debit Card,Region XI,Completed,32,True
+TXN-000242,USR-8973,2024-08-12,Mobile Legends,Android,257,79,0.1,71.1,Convenience Store,Region X,Failed,18,False
+TXN-000243,USR-3536,2024-08-12,Free Fire,iOS,2180,899,0.05,854.05,GCash,Region X,Refunded,32,True
+TXN-000244,USR-4111,2024-09-25,Free Fire,Android,140,59,0.0,59.0,Credit Card,Region XI,Completed,42,False
+TXN-000245,USR-5861,2024-09-24,PUBG Mobile,iOS,60,79,0.0,79.0,Debit Card,Region X,Failed,24,False
+TXN-000246,USR-4566,2024-11-08,PUBG Mobile,PC,600,99,0.0,99.0,Debit Card,Region VI,Failed,37,True
+TXN-000247,USR-1958,2024-03-22,Clash of Clans,Android,2500,249,0.0,249.0,Convenience Store,Region VII,Pending,40,True
+TXN-000248,USR-9883,2024-07-05,Genshin Impact,PC,6480,6499,0.15,5524.15,Convenience Store,Region I,Completed,19,False
+TXN-000249,USR-1998,2024-07-09,Roblox,Android,1700,99,0.0,99.0,Bank Transfer,Region VI,Completed,21,True
+TXN-000250,USR-6138,2024-05-24,Roblox,iOS,800,429,0.0,429.0,Convenience Store,Region IV-A,Completed,41,False
+TXN-000251,USR-1936,2024-07-17,PUBG Mobile,Android,6000,999,0.15,849.15,Convenience Store,Region III,Completed,33,False
+TXN-000252,USR-1821,2024-07-28,Valorant,PC,11000,1749,0.15,1486.65,Convenience Store,Region XI,Completed,45,True
+TXN-000253,USR-8811,2024-06-22,Roblox,PC,400,219,0.0,219.0,Maya,Region VII,Completed,35,False
+TXN-000254,USR-9238,2024-12-13,Call of Duty Mobile,PC,400,219,0.05,208.05,Bank Transfer,Region XI,Failed,42,False
+TXN-000255,USR-9701,2024-11-02,Valorant,iOS,5350,849,0.15,721.65,Debit Card,Region I,Completed,35,False
+TXN-000256,USR-3579,2024-01-27,PUBG Mobile,Console,1500,249,0.0,249.0,Credit Card,Region IV-A,Completed,40,True
+TXN-000257,USR-1931,2024-11-19,Valorant,PC,1000,159,0.15,135.15,GCash,Region VII,Completed,42,False
+TXN-000258,USR-9320,2024-11-27,Mobile Legends,PC,172,59,0.05,56.05,Credit Card,Region X,Failed,39,False
+TXN-000259,USR-2312,2024-06-20,Valorant,iOS,3650,589,0.0,589.0,Credit Card,NCR,Completed,39,True
+TXN-000260,USR-4044,2024-02-03,Genshin Impact,Console,1980,2199,0.0,2199.0,Debit Card,NCR,Failed,42,False
+TXN-000261,USR-2122,2024-06-17,Mobile Legends,iOS,706,219,0.15,186.15,Convenience Store,Region IV-A,Completed,14,False
+TXN-000262,USR-2113,2024-02-18,Free Fire,PC,720,299,0.0,299.0,Credit Card,NCR,Pending,14,False
+TXN-000263,USR-4853,2024-10-12,Mobile Legends,Console,2195,649,0.15,551.65,Debit Card,Region III,Completed,39,False
+TXN-000264,USR-7615,2024-12-13,Roblox,Console,10000,999,0.1,899.1,Convenience Store,Region X,Refunded,18,True
+TXN-000265,USR-2964,2024-07-16,Roblox,Console,800,429,0.0,429.0,Bank Transfer,NCR,Completed,21,False
+TXN-000266,USR-5033,2024-05-25,Roblox,iOS,80,49,0.05,46.55,Credit Card,Region X,Pending,32,False
+TXN-000267,USR-1651,2024-05-09,Clash of Clans,iOS,5000,499,0.1,449.1,Credit Card,Region III,Refunded,28,False
+TXN-000268,USR-2343,2024-12-02,Genshin Impact,Android,300,329,0.0,329.0,Convenience Store,Region IV-A,Refunded,45,False
+TXN-000269,USR-7868,2024-11-04,Valorant,PC,475,79,0.0,79.0,Convenience Store,Region VI,Pending,36,True
+TXN-000270,USR-9565,2024-03-17,PUBG Mobile,Console,6000,999,0.0,999.0,Bank Transfer,Region X,Failed,21,False
+TXN-000271,USR-6183,2024-06-19,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,Bank Transfer,Region VI,Completed,31,False
+TXN-000272,USR-5272,2024-02-11,Free Fire,iOS,70,29,0.0,29.0,Maya,Region X,Completed,16,True
+TXN-000273,USR-4346,2024-10-25,Roblox,Android,80,49,0.0,49.0,Bank Transfer,Region XI,Completed,38,True
+TXN-000274,USR-6147,2024-12-05,Call of Duty Mobile,Android,800,429,0.0,429.0,GCash,Region XI,Failed,21,True
+TXN-000275,USR-4910,2024-03-13,Free Fire,Android,355,149,0.0,149.0,Credit Card,Region XI,Completed,38,True
+TXN-000276,USR-5351,2024-06-28,Roblox,Android,1700,99,0.0,99.0,Maya,NCR,Pending,13,False
+TXN-000277,USR-7484,2024-06-07,Call of Duty Mobile,PC,400,219,0.1,197.1,Bank Transfer,Region VII,Refunded,42,True
+TXN-000278,USR-3144,2024-12-01,PUBG Mobile,iOS,1500,249,0.05,236.55,GCash,Region III,Completed,42,True
+TXN-000279,USR-5915,2024-12-23,Genshin Impact,Console,60,79,0.0,79.0,GCash,Region IV-A,Completed,16,False
+TXN-000280,USR-8491,2024-12-05,Free Fire,Console,720,299,0.0,299.0,GCash,Region X,Refunded,18,False
+TXN-000281,USR-6180,2024-07-19,Mobile Legends,Android,86,29,0.05,27.55,GCash,Region III,Refunded,16,False
+TXN-000282,USR-2188,2024-03-07,Genshin Impact,PC,6480,6499,0.15,5524.15,GCash,Region IV-A,Pending,30,True
+TXN-000283,USR-1152,2024-10-31,Call of Duty Mobile,Console,8000,4299,0.0,4299.0,Maya,Region IV-A,Failed,19,True
+TXN-000284,USR-8508,2024-12-28,PUBG Mobile,PC,300,329,0.15,279.65,Bank Transfer,Region XI,Completed,34,True
+TXN-000285,USR-2638,2024-02-13,Free Fire,iOS,2180,899,0.1,809.1,GCash,Region XI,Completed,19,True
+TXN-000286,USR-2200,2024-06-07,Call of Duty Mobile,Console,80,49,0.15,41.65,Credit Card,Region III,Pending,31,False
+TXN-000287,USR-9808,2024-10-13,Genshin Impact,iOS,6480,6499,0.0,6499.0,Convenience Store,NCR,Completed,43,False
+TXN-000288,USR-4492,2024-07-11,Mobile Legends,Android,5000,499,0.05,474.05,Bank Transfer,Region IV-A,Failed,34,False
+TXN-000289,USR-9288,2024-11-25,Clash of Clans,Console,20000,1999,0.05,1899.05,Credit Card,Region VII,Refunded,16,True
+TXN-000290,USR-5345,2024-06-17,Call of Duty Mobile,Console,4000,2149,0.15,1826.65,Credit Card,Region VII,Failed,20,False
+TXN-000291,USR-3170,2024-03-06,PUBG Mobile,Console,600,99,0.0,99.0,Convenience Store,Region X,Refunded,45,True
+TXN-000292,USR-6718,2024-12-09,Mobile Legends,iOS,706,219,0.05,208.05,GCash,Region I,Completed,16,False
+TXN-000293,USR-2127,2024-12-25,Mobile Legends,PC,706,219,0.15,186.15,Maya,Region VI,Completed,26,False
+TXN-000294,USR-5002,2024-12-16,Call of Duty Mobile,iOS,8000,4299,0.15,3654.15,GCash,NCR,Refunded,22,False
+TXN-000295,USR-7054,2024-09-26,Roblox,Android,10000,999,0.0,999.0,Convenience Store,Region I,Completed,44,True
+TXN-000296,USR-5669,2024-02-17,Roblox,Console,4500,99,0.0,99.0,Bank Transfer,NCR,Completed,21,False
+TXN-000297,USR-3584,2024-11-26,Mobile Legends,Console,257,79,0.0,79.0,Debit Card,Region VI,Completed,27,False
+TXN-000298,USR-8179,2024-12-09,Mobile Legends,Android,5000,499,0.0,499.0,Credit Card,Region VII,Completed,22,True
+TXN-000299,USR-9900,2024-08-04,Roblox,Android,10000,999,0.0,999.0,Debit Card,Region VI,Completed,32,False
+TXN-000300,USR-5956,2024-09-17,Roblox,PC,800,429,0.15,364.65,Debit Card,Region X,Completed,32,True
+TXN-000301,USR-9666,2024-07-04,PUBG Mobile,iOS,600,99,0.0,99.0,Convenience Store,Region IV-A,Completed,13,False
+TXN-000302,USR-1128,2024-01-10,PUBG Mobile,Console,60,79,0.1,71.1,Credit Card,Region X,Completed,44,False
+TXN-000303,USR-5905,2024-07-04,Mobile Legends,Console,257,79,0.0,79.0,Debit Card,Region VII,Completed,25,False
+TXN-000304,USR-2697,2024-06-07,Call of Duty Mobile,iOS,4000,2149,0.1,1934.1,Debit Card,Region X,Failed,20,True
+TXN-000305,USR-3200,2024-04-02,PUBG Mobile,PC,3000,499,0.0,499.0,Debit Card,NCR,Completed,17,False
+TXN-000306,USR-5333,2024-04-19,Valorant,iOS,1000,159,0.0,159.0,Credit Card,Region VI,Refunded,13,True
+TXN-000307,USR-2891,2024-06-23,Roblox,iOS,10000,999,0.05,949.05,Debit Card,Region I,Pending,22,False
+TXN-000308,USR-2753,2024-09-05,Clash of Clans,Android,5000,499,0.05,474.05,Bank Transfer,Region VI,Completed,20,False
+TXN-000309,USR-3546,2024-04-08,Free Fire,iOS,720,299,0.15,254.15,Maya,Region X,Pending,19,False
+TXN-000310,USR-5462,2024-04-25,Roblox,iOS,10000,999,0.05,949.05,Convenience Store,Region I,Completed,28,True
+TXN-000311,USR-5616,2024-03-11,Valorant,Console,1000,159,0.1,143.1,Maya,Region I,Completed,26,True
+TXN-000312,USR-4450,2024-03-20,Free Fire,PC,2180,899,0.15,764.15,Credit Card,NCR,Refunded,19,False
+TXN-000313,USR-6617,2024-02-09,Genshin Impact,iOS,3280,3299,0.0,3299.0,Maya,Region XI,Completed,43,True
+TXN-000314,USR-4335,2024-05-31,Genshin Impact,iOS,3280,3299,0.1,2969.1,Bank Transfer,Region IV-A,Refunded,14,True
+TXN-000315,USR-5325,2024-02-21,Free Fire,Console,5600,2299,0.1,2069.1,GCash,Region XI,Completed,45,False
+TXN-000316,USR-9280,2024-09-16,Free Fire,Android,720,299,0.0,299.0,Maya,Region IV-A,Refunded,41,False
+TXN-000317,USR-9004,2024-10-03,Genshin Impact,Android,6480,6499,0.15,5524.15,Bank Transfer,Region I,Refunded,38,False
+TXN-000318,USR-5114,2024-09-26,Genshin Impact,PC,980,1099,0.0,1099.0,Debit Card,Region III,Completed,16,False
+TXN-000319,USR-1832,2024-01-20,PUBG Mobile,Console,6000,999,0.05,949.05,GCash,Region I,Refunded,20,False
+TXN-000320,USR-2512,2024-12-04,Genshin Impact,Console,1980,2199,0.0,2199.0,Debit Card,Region X,Completed,32,True
+TXN-000321,USR-7939,2024-06-21,Clash of Clans,Android,1200,119,0.0,119.0,Maya,Region X,Completed,38,False
+TXN-000322,USR-5533,2024-11-12,Valorant,Console,2050,329,0.0,329.0,Maya,Region VI,Completed,43,False
+TXN-000323,USR-1722,2024-03-08,Call of Duty Mobile,iOS,80,49,0.1,44.1,Convenience Store,Region XI,Pending,24,False
+TXN-000324,USR-1058,2024-11-01,Roblox,PC,80,49,0.05,46.55,Bank Transfer,NCR,Pending,28,False
+TXN-000325,USR-6464,2024-07-11,Call of Duty Mobile,iOS,4000,2149,0.0,2149.0,Convenience Store,Region VII,Refunded,29,False
+TXN-000326,USR-3143,2024-03-19,Free Fire,PC,355,149,0.15,126.65,GCash,Region VI,Refunded,41,False
+TXN-000327,USR-5291,2024-03-24,Mobile Legends,Console,706,219,0.0,219.0,GCash,Region III,Completed,20,False
+TXN-000328,USR-3647,2024-04-02,Call of Duty Mobile,PC,8000,4299,0.05,4084.05,Bank Transfer,Region IV-A,Pending,40,False
+TXN-000329,USR-8239,2024-12-20,PUBG Mobile,Console,6000,999,0.1,899.1,Debit Card,Region VII,Failed,22,False
+TXN-000330,USR-8007,2024-11-15,Call of Duty Mobile,Console,8000,4299,0.0,4299.0,Credit Card,Region I,Completed,14,False
+TXN-000331,USR-1158,2024-03-25,PUBG Mobile,PC,300,329,0.0,329.0,Credit Card,Region XI,Failed,24,True
+TXN-000332,USR-2832,2024-08-12,Call of Duty Mobile,Console,4000,2149,0.05,2041.55,Maya,Region IV-A,Completed,22,True
+TXN-000333,USR-2232,2024-01-23,Call of Duty Mobile,iOS,4000,2149,0.0,2149.0,Convenience Store,Region VII,Completed,28,False
+TXN-000334,USR-3442,2024-07-29,PUBG Mobile,iOS,600,99,0.15,84.15,Debit Card,Region VII,Pending,23,False
+TXN-000335,USR-9938,2024-07-05,Valorant,Console,1000,159,0.1,143.1,Bank Transfer,Region I,Completed,45,True
+TXN-000336,USR-1590,2024-12-12,Roblox,iOS,80,49,0.1,44.1,GCash,Region VI,Pending,25,False
+TXN-000337,USR-7049,2024-05-01,Genshin Impact,Android,3280,3299,0.0,3299.0,Credit Card,Region VII,Pending,43,False
+TXN-000338,USR-3426,2024-08-15,Roblox,PC,4500,99,0.15,84.15,Bank Transfer,Region III,Completed,43,True
+TXN-000339,USR-8041,2024-11-08,Valorant,Android,2050,329,0.05,312.55,Debit Card,Region VII,Completed,31,False
+TXN-000340,USR-3088,2024-05-25,Call of Duty Mobile,Console,4000,2149,0.05,2041.55,GCash,Region XI,Failed,31,False
+TXN-000341,USR-1685,2024-08-17,Free Fire,PC,355,149,0.0,149.0,GCash,Region XI,Refunded,19,False
+TXN-000342,USR-6050,2024-04-29,Call of Duty Mobile,PC,8000,4299,0.15,3654.15,Bank Transfer,Region X,Completed,44,False
+TXN-000343,USR-6974,2024-09-30,Genshin Impact,PC,300,329,0.15,279.65,Convenience Store,Region XI,Failed,36,False
+TXN-000344,USR-1653,2024-05-02,Valorant,Android,475,79,0.05,75.05,Bank Transfer,Region III,Completed,30,False
+TXN-000345,USR-6862,2024-06-07,Valorant,Console,475,79,0.05,75.05,Bank Transfer,Region IV-A,Completed,38,True
+TXN-000346,USR-4441,2024-08-28,Clash of Clans,Console,10000,999,0.0,999.0,GCash,Region VII,Completed,37,False
+TXN-000347,USR-5088,2024-04-09,PUBG Mobile,PC,3000,499,0.0,499.0,Bank Transfer,Region I,Completed,19,False
+TXN-000348,USR-2684,2024-07-07,Genshin Impact,PC,980,1099,0.0,1099.0,Debit Card,Region XI,Completed,42,False
+TXN-000349,USR-6794,2024-12-13,Genshin Impact,PC,300,329,0.15,279.65,Debit Card,NCR,Failed,39,False
+TXN-000350,USR-7658,2024-10-19,PUBG Mobile,iOS,600,99,0.05,94.05,Debit Card,Region VII,Completed,40,False
+TXN-000351,USR-3532,2024-08-13,Genshin Impact,PC,6480,6499,0.0,6499.0,Maya,Region IV-A,Failed,22,False
+TXN-000352,USR-4878,2024-08-24,Clash of Clans,iOS,5000,499,0.0,499.0,Bank Transfer,Region III,Pending,14,True
+TXN-000353,USR-3662,2024-05-24,Free Fire,PC,2180,899,0.0,899.0,Bank Transfer,Region IV-A,Completed,31,False
+TXN-000354,USR-3900,2024-07-14,Clash of Clans,PC,500,49,0.0,49.0,Convenience Store,Region I,Pending,42,True
+TXN-000355,USR-7755,2024-09-14,Free Fire,Android,5600,2299,0.0,2299.0,Bank Transfer,Region VI,Completed,20,False
+TXN-000356,USR-1406,2024-09-27,PUBG Mobile,Console,60,79,0.0,79.0,Convenience Store,Region III,Pending,37,True
+TXN-000357,USR-3938,2024-08-02,Mobile Legends,Console,257,79,0.1,71.1,Convenience Store,Region IV-A,Completed,13,False
+TXN-000358,USR-6442,2024-03-23,Valorant,PC,2050,329,0.0,329.0,Convenience Store,Region VI,Completed,32,False
+TXN-000359,USR-7745,2024-04-12,Clash of Clans,Android,20000,1999,0.0,1999.0,Bank Transfer,Region VI,Completed,15,True
+TXN-000360,USR-5065,2024-11-05,Free Fire,Console,2180,899,0.0,899.0,Credit Card,Region XI,Completed,41,True
+TXN-000361,USR-5371,2024-03-11,PUBG Mobile,PC,600,99,0.0,99.0,GCash,Region VII,Failed,15,False
+TXN-000362,USR-3608,2024-05-08,PUBG Mobile,iOS,60,79,0.0,79.0,Credit Card,Region X,Completed,35,False
+TXN-000363,USR-2771,2024-01-27,Mobile Legends,iOS,86,29,0.1,26.1,GCash,Region III,Completed,21,False
+TXN-000364,USR-7267,2024-11-24,PUBG Mobile,Android,6000,999,0.0,999.0,Convenience Store,Region I,Pending,42,True
+TXN-000365,USR-1634,2024-09-03,PUBG Mobile,Console,60,79,0.0,79.0,GCash,Region III,Completed,42,False
+TXN-000366,USR-8711,2024-07-09,Valorant,iOS,3650,589,0.0,589.0,GCash,Region I,Refunded,30,True
+TXN-000367,USR-4644,2024-10-10,Free Fire,iOS,355,149,0.1,134.1,Debit Card,NCR,Completed,13,False
+TXN-000368,USR-4269,2024-02-22,Genshin Impact,iOS,3280,3299,0.0,3299.0,Maya,Region I,Completed,23,False
+TXN-000369,USR-8541,2024-12-30,Genshin Impact,PC,6480,6499,0.0,6499.0,Credit Card,Region III,Pending,35,False
+TXN-000370,USR-6728,2024-09-21,Free Fire,PC,70,29,0.0,29.0,Maya,Region XI,Completed,45,False
+TXN-000371,USR-6000,2024-03-04,Call of Duty Mobile,iOS,2000,1099,0.1,989.1,Debit Card,Region III,Failed,45,False
+TXN-000372,USR-4728,2024-05-25,Call of Duty Mobile,Console,800,429,0.0,429.0,Maya,Region VI,Failed,26,False
+TXN-000373,USR-4652,2024-02-12,Call of Duty Mobile,Android,400,219,0.15,186.15,Debit Card,Region IV-A,Completed,35,False
+TXN-000374,USR-1387,2024-03-23,Roblox,iOS,10000,999,0.0,999.0,Convenience Store,Region IV-A,Completed,37,False
+TXN-000375,USR-4164,2024-05-19,Roblox,PC,4500,99,0.0,99.0,Convenience Store,Region VI,Completed,45,True
+TXN-000376,USR-7528,2024-08-18,Roblox,Android,4500,99,0.0,99.0,Maya,Region IV-A,Completed,17,False
+TXN-000377,USR-6378,2024-09-19,Clash of Clans,iOS,20000,1999,0.0,1999.0,GCash,Region VII,Failed,24,False
+TXN-000378,USR-5564,2024-03-16,PUBG Mobile,iOS,6000,999,0.1,899.1,Bank Transfer,Region IV-A,Completed,22,True
+TXN-000379,USR-2137,2024-08-11,Call of Duty Mobile,Console,8000,4299,0.1,3869.1,Convenience Store,Region I,Completed,35,False
+TXN-000380,USR-5573,2024-02-16,Mobile Legends,PC,2195,649,0.0,649.0,Bank Transfer,Region III,Refunded,34,False
+TXN-000381,USR-6753,2024-04-23,Clash of Clans,Android,10000,999,0.1,899.1,Bank Transfer,Region XI,Completed,42,True
+TXN-000382,USR-9346,2024-08-18,Valorant,iOS,1000,159,0.05,151.05,Credit Card,Region VI,Pending,21,True
+TXN-000383,USR-7548,2024-06-27,PUBG Mobile,Android,600,99,0.0,99.0,Credit Card,Region XI,Completed,30,False
+TXN-000384,USR-9785,2024-01-14,Roblox,PC,800,429,0.0,429.0,Debit Card,Region XI,Pending,32,False
+TXN-000385,USR-6425,2024-07-31,Clash of Clans,Console,2500,249,0.0,249.0,Debit Card,Region X,Refunded,38,False
+TXN-000386,USR-1452,2024-01-28,Mobile Legends,Console,5000,499,0.0,499.0,GCash,Region I,Completed,17,False
+TXN-000387,USR-2889,2024-07-21,Free Fire,Console,5600,2299,0.0,2299.0,Convenience Store,Region I,Completed,43,False
+TXN-000388,USR-5279,2024-09-14,Valorant,PC,5350,849,0.0,849.0,Credit Card,Region VII,Completed,37,True
+TXN-000389,USR-3925,2024-07-10,Free Fire,Console,5600,2299,0.0,2299.0,Convenience Store,Region X,Completed,43,True
+TXN-000390,USR-5349,2024-04-30,Roblox,PC,400,219,0.0,219.0,Credit Card,Region XI,Refunded,24,False
+TXN-000391,USR-1626,2024-07-16,Roblox,PC,10000,999,0.05,949.05,Credit Card,Region IV-A,Completed,45,False
+TXN-000392,USR-2776,2024-02-11,Valorant,iOS,3650,589,0.1,530.1,GCash,NCR,Completed,29,True
+TXN-000393,USR-8119,2024-07-10,Valorant,iOS,5350,849,0.0,849.0,Credit Card,Region III,Pending,21,False
+TXN-000394,USR-6663,2024-04-24,Clash of Clans,Console,20000,1999,0.0,1999.0,Maya,Region I,Completed,33,False
+TXN-000395,USR-6139,2024-01-15,Genshin Impact,Console,300,329,0.05,312.55,Credit Card,Region IV-A,Pending,35,True
+TXN-000396,USR-8149,2024-06-12,PUBG Mobile,Console,60,79,0.15,67.15,Debit Card,Region VII,Pending,38,True
+TXN-000397,USR-9379,2024-02-20,Mobile Legends,iOS,257,79,0.0,79.0,Maya,Region X,Completed,17,False
+TXN-000398,USR-2894,2024-12-31,Mobile Legends,Console,2195,649,0.0,649.0,Bank Transfer,NCR,Pending,15,False
+TXN-000399,USR-7311,2024-11-28,Free Fire,PC,2180,899,0.15,764.15,Convenience Store,Region I,Completed,14,False
+TXN-000400,USR-4114,2024-06-20,Valorant,PC,1000,159,0.15,135.15,Credit Card,Region I,Refunded,23,False
+TXN-000401,USR-5173,2024-03-15,Roblox,iOS,800,429,0.0,429.0,Credit Card,Region X,Pending,27,False
+TXN-000402,USR-1727,2024-03-11,Valorant,iOS,3650,589,0.0,589.0,GCash,Region IV-A,Refunded,19,False
+TXN-000403,USR-8144,2024-01-20,Free Fire,Android,70,29,0.05,27.55,Convenience Store,NCR,Refunded,19,False
+TXN-000404,USR-1027,2024-05-26,Genshin Impact,PC,300,329,0.15,279.65,Bank Transfer,Region IV-A,Completed,44,False
+TXN-000405,USR-9518,2024-08-29,Call of Duty Mobile,Android,8000,4299,0.1,3869.1,Convenience Store,Region X,Refunded,43,False
+TXN-000406,USR-9821,2024-12-22,Valorant,iOS,3650,589,0.0,589.0,Credit Card,Region VII,Failed,33,False
+TXN-000407,USR-4228,2024-03-12,Valorant,PC,3650,589,0.1,530.1,Bank Transfer,Region X,Completed,27,True
+TXN-000408,USR-6967,2024-12-27,Free Fire,Console,70,29,0.0,29.0,Debit Card,Region XI,Completed,28,False
+TXN-000409,USR-8066,2024-08-28,Clash of Clans,PC,500,49,0.0,49.0,GCash,Region I,Completed,19,False
+TXN-000410,USR-2146,2024-08-17,Call of Duty Mobile,iOS,80,49,0.1,44.1,Maya,Region X,Completed,24,False
+TXN-000411,USR-6409,2024-11-11,Genshin Impact,Android,1980,2199,0.05,2089.05,Bank Transfer,Region VII,Completed,37,False
+TXN-000412,USR-6143,2024-01-03,Clash of Clans,Console,1200,119,0.05,113.05,Debit Card,Region XI,Completed,39,False
+TXN-000413,USR-3041,2024-02-10,Mobile Legends,iOS,706,219,0.1,197.1,Credit Card,NCR,Pending,17,False
+TXN-000414,USR-5920,2024-01-10,PUBG Mobile,Console,300,329,0.0,329.0,Bank Transfer,Region III,Completed,16,False
+TXN-000415,USR-9308,2024-05-11,Valorant,PC,3650,589,0.0,589.0,Debit Card,Region X,Refunded,29,False
+TXN-000416,USR-6067,2024-04-20,Genshin Impact,iOS,60,79,0.0,79.0,Credit Card,Region XI,Completed,20,False
+TXN-000417,USR-7691,2024-03-17,Genshin Impact,iOS,980,1099,0.0,1099.0,GCash,Region I,Failed,15,True
+TXN-000418,USR-6344,2024-10-07,PUBG Mobile,Android,6000,999,0.15,849.15,Debit Card,NCR,Completed,17,True
+TXN-000419,USR-7592,2024-11-07,Roblox,Android,4500,99,0.05,94.05,Maya,Region X,Failed,41,False
+TXN-000420,USR-5844,2024-09-27,Genshin Impact,Console,1980,2199,0.0,2199.0,Maya,Region IV-A,Pending,36,True
+TXN-000421,USR-3085,2024-08-04,Mobile Legends,Android,2195,649,0.15,551.65,Credit Card,Region VII,Completed,14,False
+TXN-000422,USR-4143,2024-02-26,Valorant,Console,5350,849,0.0,849.0,Debit Card,Region I,Completed,24,False
+TXN-000423,USR-7888,2024-05-27,Call of Duty Mobile,Android,4000,2149,0.15,1826.65,Bank Transfer,NCR,Failed,33,False
+TXN-000424,USR-7211,2024-05-01,Mobile Legends,iOS,706,219,0.0,219.0,Maya,Region I,Failed,19,False
+TXN-000425,USR-3851,2024-06-03,Mobile Legends,Console,257,79,0.0,79.0,Convenience Store,Region IV-A,Completed,41,False
+TXN-000426,USR-5930,2024-03-03,Valorant,Android,5350,849,0.15,721.65,Maya,Region IV-A,Completed,37,False
+TXN-000427,USR-7653,2024-01-25,Mobile Legends,PC,706,219,0.15,186.15,Credit Card,Region X,Completed,21,True
+TXN-000428,USR-9977,2024-05-02,Genshin Impact,PC,6480,6499,0.0,6499.0,Convenience Store,Region X,Refunded,25,True
+TXN-000429,USR-1006,2024-08-02,Mobile Legends,Android,706,219,0.15,186.15,Maya,Region IV-A,Completed,25,False
+TXN-000430,USR-5978,2024-11-23,PUBG Mobile,Console,1500,249,0.0,249.0,Debit Card,NCR,Refunded,29,True
+TXN-000431,USR-5700,2024-11-14,Clash of Clans,iOS,20000,1999,0.1,1799.1,Credit Card,Region IV-A,Pending,44,False
+TXN-000432,USR-4443,2024-08-22,Valorant,PC,3650,589,0.1,530.1,Convenience Store,Region VII,Completed,41,False
+TXN-000433,USR-8043,2024-02-02,Roblox,PC,10000,999,0.15,849.15,Maya,Region X,Pending,31,False
+TXN-000434,USR-6279,2024-02-26,Roblox,Console,1700,99,0.1,89.1,Convenience Store,Region X,Pending,27,False
+TXN-000435,USR-8618,2024-09-12,Genshin Impact,Android,300,329,0.15,279.65,GCash,Region X,Completed,25,True
+TXN-000436,USR-8238,2024-11-01,Call of Duty Mobile,PC,400,219,0.1,197.1,Maya,Region X,Completed,23,False
+TXN-000437,USR-8244,2024-10-01,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,Debit Card,Region III,Refunded,40,True
+TXN-000438,USR-4501,2024-01-09,PUBG Mobile,iOS,300,329,0.05,312.55,Debit Card,Region IV-A,Failed,25,True
+TXN-000439,USR-9375,2024-11-19,Valorant,PC,3650,589,0.0,589.0,GCash,Region VII,Failed,18,False
+TXN-000440,USR-8752,2024-09-20,Free Fire,Console,5600,2299,0.0,2299.0,Debit Card,Region III,Pending,14,False
+TXN-000441,USR-3780,2024-10-21,Valorant,Console,3650,589,0.0,589.0,Maya,Region I,Failed,19,True
+TXN-000442,USR-2389,2024-05-03,Call of Duty Mobile,Console,400,219,0.0,219.0,Maya,Region XI,Refunded,26,True
+TXN-000443,USR-5649,2024-03-14,Valorant,PC,11000,1749,0.1,1574.1,Bank Transfer,Region I,Refunded,15,False
+TXN-000444,USR-9445,2024-05-29,Clash of Clans,Android,10000,999,0.05,949.05,Debit Card,Region VI,Pending,21,True
+TXN-000445,USR-6491,2024-08-07,Call of Duty Mobile,Console,4000,2149,0.0,2149.0,GCash,Region I,Pending,13,False
+TXN-000446,USR-2530,2024-01-01,Call of Duty Mobile,Android,80,49,0.15,41.65,Convenience Store,Region VII,Completed,36,False
+TXN-000447,USR-4848,2024-11-10,Mobile Legends,PC,5000,499,0.15,424.15,Credit Card,Region XI,Failed,39,False
+TXN-000448,USR-6085,2024-06-29,Free Fire,PC,140,59,0.05,56.05,Bank Transfer,Region VII,Refunded,17,True
+TXN-000449,USR-4680,2024-05-03,Genshin Impact,iOS,1980,2199,0.0,2199.0,Debit Card,Region IV-A,Refunded,34,False
+TXN-000450,USR-4262,2024-10-19,Valorant,Console,3650,589,0.0,589.0,Credit Card,Region XI,Completed,24,True
+TXN-000451,USR-3414,2024-08-01,PUBG Mobile,iOS,60,79,0.1,71.1,Credit Card,Region VII,Completed,44,False
+TXN-000452,USR-1400,2024-04-05,Roblox,PC,10000,999,0.1,899.1,Credit Card,Region III,Refunded,25,True
+TXN-000453,USR-1757,2024-12-06,PUBG Mobile,PC,300,329,0.0,329.0,Maya,Region I,Refunded,26,True
+TXN-000454,USR-5011,2024-12-08,Roblox,Android,4500,99,0.0,99.0,Convenience Store,Region XI,Completed,43,True
+TXN-000455,USR-8784,2024-02-13,Genshin Impact,iOS,980,1099,0.1,989.1,Bank Transfer,Region I,Completed,45,False
+TXN-000456,USR-2193,2024-09-25,Free Fire,iOS,70,29,0.15,24.65,Convenience Store,Region III,Completed,35,False
+TXN-000457,USR-8461,2024-07-03,Mobile Legends,iOS,2195,649,0.05,616.55,Credit Card,Region III,Completed,35,True
+TXN-000458,USR-7790,2024-02-04,Valorant,Console,3650,589,0.0,589.0,Convenience Store,Region I,Refunded,21,True
+TXN-000459,USR-4185,2024-09-26,Call of Duty Mobile,Android,80,49,0.0,49.0,GCash,Region X,Completed,17,True
+TXN-000460,USR-7291,2024-10-05,Clash of Clans,PC,500,49,0.0,49.0,Maya,Region X,Completed,41,True
+TXN-000461,USR-9099,2024-09-16,Genshin Impact,Console,980,1099,0.0,1099.0,Debit Card,Region VII,Completed,40,False
+TXN-000462,USR-7547,2024-09-16,Call of Duty Mobile,PC,4000,2149,0.1,1934.1,GCash,Region X,Completed,37,True
+TXN-000463,USR-4997,2024-10-10,Call of Duty Mobile,Console,800,429,0.0,429.0,Credit Card,Region VI,Completed,17,False
+TXN-000464,USR-3417,2024-01-11,Mobile Legends,PC,86,29,0.05,27.55,Convenience Store,Region I,Completed,18,True
+TXN-000465,USR-1090,2024-07-18,Genshin Impact,iOS,3280,3299,0.0,3299.0,Credit Card,Region XI,Completed,21,True
+TXN-000466,USR-2746,2024-08-28,Call of Duty Mobile,PC,400,219,0.05,208.05,GCash,Region III,Completed,32,False
+TXN-000467,USR-7965,2024-01-23,Free Fire,PC,70,29,0.0,29.0,Credit Card,NCR,Failed,19,False
+TXN-000468,USR-4585,2024-11-21,Valorant,Android,2050,329,0.0,329.0,Debit Card,Region XI,Completed,20,False
+TXN-000469,USR-3881,2024-07-17,PUBG Mobile,Android,600,99,0.0,99.0,Bank Transfer,Region I,Failed,44,True
+TXN-000470,USR-9486,2024-07-10,Clash of Clans,PC,2500,249,0.0,249.0,GCash,Region III,Completed,27,False
+TXN-000471,USR-8611,2024-05-09,Roblox,PC,800,429,0.0,429.0,Maya,Region VI,Completed,16,True
+TXN-000472,USR-1822,2024-01-09,Valorant,Console,2050,329,0.0,329.0,Debit Card,Region III,Refunded,34,False
+TXN-000473,USR-5082,2024-07-01,Genshin Impact,Android,1980,2199,0.1,1979.1,GCash,NCR,Refunded,14,True
+TXN-000474,USR-2988,2024-02-04,Free Fire,PC,70,29,0.0,29.0,Maya,Region IV-A,Completed,27,False
+TXN-000475,USR-8478,2024-06-25,Mobile Legends,Console,172,59,0.0,59.0,Debit Card,Region X,Pending,31,False
+TXN-000476,USR-3184,2024-05-03,Genshin Impact,Android,300,329,0.0,329.0,Convenience Store,Region X,Pending,29,False
+TXN-000477,USR-8612,2024-12-02,Free Fire,PC,2180,899,0.0,899.0,Debit Card,Region IV-A,Completed,37,False
+TXN-000478,USR-9702,2024-11-17,Call of Duty Mobile,PC,2000,1099,0.0,1099.0,Maya,Region I,Pending,35,False
+TXN-000479,USR-6198,2024-02-23,Roblox,PC,80,49,0.15,41.65,Maya,Region VI,Completed,17,True
+TXN-000480,USR-8251,2024-10-24,Roblox,Console,800,429,0.05,407.55,Maya,Region I,Failed,23,False
+TXN-000481,USR-9270,2024-06-19,Call of Duty Mobile,PC,800,429,0.0,429.0,Bank Transfer,Region I,Completed,31,False
+TXN-000482,USR-7991,2024-03-09,Call of Duty Mobile,PC,400,219,0.05,208.05,Convenience Store,Region III,Completed,17,False
+TXN-000483,USR-9976,2024-01-23,Roblox,Console,400,219,0.0,219.0,Maya,Region III,Completed,28,False
+TXN-000484,USR-8305,2024-06-29,Clash of Clans,PC,20000,1999,0.05,1899.05,Convenience Store,Region III,Completed,45,False
+TXN-000485,USR-3607,2024-10-06,Clash of Clans,PC,5000,499,0.15,424.15,Credit Card,NCR,Completed,32,True
+TXN-000486,USR-8777,2024-06-22,Free Fire,Console,70,29,0.0,29.0,Debit Card,Region X,Completed,38,True
+TXN-000487,USR-8373,2024-11-25,Free Fire,PC,70,29,0.0,29.0,Credit Card,Region XI,Completed,16,False
+TXN-000488,USR-5246,2024-03-30,Genshin Impact,Console,3280,3299,0.1,2969.1,GCash,Region XI,Refunded,20,True
+TXN-000489,USR-5050,2024-12-16,Free Fire,iOS,355,149,0.05,141.55,GCash,Region XI,Completed,43,False
+TXN-000490,USR-5543,2024-08-25,PUBG Mobile,Android,60,79,0.0,79.0,Maya,Region XI,Completed,29,True
+TXN-000491,USR-9540,2024-12-22,Roblox,Android,80,49,0.0,49.0,Convenience Store,Region III,Pending,14,False
+TXN-000492,USR-8939,2024-09-02,PUBG Mobile,iOS,1500,249,0.0,249.0,Credit Card,NCR,Failed,15,False
+TXN-000493,USR-4919,2024-11-19,Clash of Clans,Android,5000,499,0.05,474.05,Bank Transfer,NCR,Refunded,34,False
+TXN-000494,USR-5499,2024-04-03,Call of Duty Mobile,Android,4000,2149,0.05,2041.55,GCash,Region VI,Completed,39,False
+TXN-000495,USR-8206,2024-03-10,Free Fire,iOS,355,149,0.1,134.1,Maya,Region III,Completed,29,False
+TXN-000496,USR-2269,2024-02-02,Call of Duty Mobile,Console,4000,2149,0.15,1826.65,Debit Card,Region VI,Refunded,25,False
+TXN-000497,USR-5681,2024-08-22,Roblox,Console,1700,99,0.0,99.0,Convenience Store,Region VII,Completed,34,False
+TXN-000498,USR-4841,2024-01-19,Valorant,PC,2050,329,0.05,312.55,Convenience Store,Region I,Failed,16,False
+TXN-000499,USR-5451,2024-05-30,Call of Duty Mobile,Android,2000,1099,0.0,1099.0,Debit Card,Region III,Pending,21,False
+TXN-000500,USR-6502,2024-04-13,Call of Duty Mobile,Android,2000,1099,0.1,989.1,Convenience Store,Region VII,Completed,26,True
+TXN-000501,USR-6238,2024-01-23,Valorant,Console,11000,1749,0.1,1574.1,Bank Transfer,Region VII,Completed,34,False
+TXN-000502,USR-9849,2024-04-12,Call of Duty Mobile,Android,4000,2149,0.0,2149.0,Bank Transfer,Region III,Refunded,16,False
+TXN-000503,USR-2320,2024-01-22,Free Fire,PC,140,59,0.0,59.0,Convenience Store,Region III,Failed,28,False
+TXN-000504,USR-3267,2024-06-10,Roblox,iOS,400,219,0.0,219.0,Convenience Store,Region VII,Completed,44,False
+TXN-000505,USR-3471,2024-06-07,PUBG Mobile,iOS,3000,499,0.15,424.15,Convenience Store,Region X,Refunded,17,False
+TXN-000506,USR-4788,2024-09-20,Free Fire,PC,5600,2299,0.05,2184.05,Credit Card,Region X,Completed,15,True
+TXN-000507,USR-7275,2024-07-22,Mobile Legends,PC,706,219,0.1,197.1,Bank Transfer,Region X,Completed,35,True
+TXN-000508,USR-3503,2024-10-05,Free Fire,PC,720,299,0.05,284.05,GCash,Region III,Completed,17,False
+TXN-000509,USR-4505,2024-08-30,Genshin Impact,Android,6480,6499,0.0,6499.0,GCash,Region I,Completed,39,True
+TXN-000510,USR-2052,2024-05-09,PUBG Mobile,PC,1500,249,0.15,211.65,GCash,Region III,Completed,18,True
+TXN-000511,USR-7797,2024-01-19,Roblox,iOS,400,219,0.0,219.0,Credit Card,Region III,Failed,43,False
+TXN-000512,USR-7678,2024-11-27,PUBG Mobile,PC,6000,999,0.1,899.1,Convenience Store,Region III,Pending,21,False
+TXN-000513,USR-6421,2024-04-07,Call of Duty Mobile,Console,800,429,0.15,364.65,GCash,Region X,Pending,30,False
+TXN-000514,USR-9890,2024-05-26,Roblox,PC,80,49,0.0,49.0,Credit Card,Region VII,Refunded,15,False
+TXN-000515,USR-8633,2024-07-01,Roblox,PC,4500,99,0.15,84.15,Bank Transfer,Region XI,Completed,19,True
+TXN-000516,USR-7812,2024-01-25,Genshin Impact,Android,6480,6499,0.0,6499.0,Debit Card,Region I,Pending,15,False
+TXN-000517,USR-2020,2024-12-01,Roblox,iOS,4500,99,0.15,84.15,Bank Transfer,Region VI,Completed,44,False
+TXN-000518,USR-4388,2024-06-18,Clash of Clans,iOS,5000,499,0.1,449.1,Maya,Region X,Pending,45,False
+TXN-000519,USR-7883,2024-05-19,Roblox,Console,1700,99,0.0,99.0,Maya,Region VII,Pending,27,True
+TXN-000520,USR-7381,2024-03-04,PUBG Mobile,PC,300,329,0.0,329.0,Convenience Store,Region VI,Completed,35,False
+TXN-000521,USR-1320,2024-07-07,PUBG Mobile,Console,1500,249,0.0,249.0,GCash,Region XI,Completed,40,True
+TXN-000522,USR-7232,2024-08-11,Call of Duty Mobile,Android,800,429,0.0,429.0,GCash,Region VI,Failed,43,True
+TXN-000523,USR-8814,2024-07-23,Free Fire,PC,2180,899,0.05,854.05,Convenience Store,Region I,Pending,32,False
+TXN-000524,USR-1096,2024-08-13,Call of Duty Mobile,Android,80,49,0.0,49.0,Convenience Store,Region VII,Refunded,27,True
+TXN-000525,USR-6763,2024-07-16,Valorant,Console,11000,1749,0.1,1574.1,Maya,Region X,Completed,14,True
+TXN-000526,USR-5892,2024-06-22,Valorant,Console,3650,589,0.05,559.55,Maya,Region XI,Completed,16,True
+TXN-000527,USR-7389,2024-04-05,Free Fire,iOS,5600,2299,0.0,2299.0,Bank Transfer,Region XI,Refunded,14,False
+TXN-000528,USR-7865,2024-09-11,PUBG Mobile,Android,600,99,0.0,99.0,Credit Card,Region I,Pending,25,False
+TXN-000529,USR-9818,2024-12-20,Mobile Legends,PC,5000,499,0.05,474.05,Convenience Store,Region I,Failed,37,True
+TXN-000530,USR-9947,2024-09-11,Genshin Impact,PC,60,79,0.05,75.05,GCash,NCR,Failed,14,False
+TXN-000531,USR-4613,2024-07-07,PUBG Mobile,iOS,300,329,0.15,279.65,GCash,NCR,Completed,43,False
+TXN-000532,USR-8999,2024-09-22,Mobile Legends,PC,5000,499,0.0,499.0,Credit Card,Region VII,Failed,16,False
+TXN-000533,USR-4595,2024-05-16,PUBG Mobile,PC,60,79,0.0,79.0,Credit Card,Region X,Pending,37,True
+TXN-000534,USR-5471,2024-02-12,Mobile Legends,Android,2195,649,0.05,616.55,Maya,Region X,Completed,37,False
+TXN-000535,USR-8140,2024-08-05,PUBG Mobile,PC,6000,999,0.05,949.05,GCash,Region III,Failed,21,True
+TXN-000536,USR-8956,2024-02-10,Free Fire,Android,5600,2299,0.15,1954.15,Debit Card,Region XI,Pending,40,False
+TXN-000537,USR-1475,2024-08-08,Valorant,iOS,2050,329,0.1,296.1,Debit Card,Region X,Pending,40,False
+TXN-000538,USR-7371,2024-11-04,Valorant,Console,5350,849,0.05,806.55,Credit Card,NCR,Refunded,21,False
+TXN-000539,USR-6507,2024-04-02,PUBG Mobile,Android,6000,999,0.0,999.0,Bank Transfer,Region VII,Refunded,20,False
+TXN-000540,USR-7624,2024-10-06,Roblox,Console,80,49,0.0,49.0,GCash,Region VI,Completed,41,False
+TXN-000541,USR-3704,2024-05-30,Call of Duty Mobile,PC,8000,4299,0.0,4299.0,Maya,Region X,Completed,20,True
+TXN-000542,USR-8657,2024-06-13,Roblox,Android,4500,99,0.15,84.15,GCash,Region III,Refunded,36,False
+TXN-000543,USR-3091,2024-02-22,PUBG Mobile,Android,60,79,0.0,79.0,GCash,Region VII,Refunded,35,False
+TXN-000544,USR-9751,2024-02-10,PUBG Mobile,iOS,300,329,0.05,312.55,GCash,Region X,Completed,25,True
+TXN-000545,USR-1441,2024-06-16,PUBG Mobile,iOS,3000,499,0.05,474.05,Debit Card,Region VI,Pending,34,True
+TXN-000546,USR-7455,2024-12-04,Roblox,Android,4500,99,0.0,99.0,Debit Card,Region IV-A,Pending,40,False
+TXN-000547,USR-1444,2024-05-31,Roblox,Console,4500,99,0.05,94.05,Maya,Region III,Completed,16,False
+TXN-000548,USR-2375,2024-06-05,Roblox,Android,80,49,0.0,49.0,Convenience Store,Region IV-A,Failed,28,False
+TXN-000549,USR-8022,2024-08-16,Free Fire,iOS,2180,899,0.0,899.0,GCash,Region X,Refunded,27,True
+TXN-000550,USR-3223,2024-11-04,Clash of Clans,Console,10000,999,0.0,999.0,GCash,Region I,Completed,18,False
+TXN-000551,USR-8564,2024-08-06,Genshin Impact,Android,300,329,0.0,329.0,Convenience Store,Region X,Completed,13,True
+TXN-000552,USR-3977,2024-03-26,Roblox,Console,1700,99,0.1,89.1,Maya,Region VII,Failed,27,False
+TXN-000553,USR-1823,2024-12-19,Clash of Clans,PC,10000,999,0.05,949.05,Debit Card,Region I,Refunded,39,False
+TXN-000554,USR-5262,2024-08-15,Roblox,Console,80,49,0.0,49.0,Credit Card,NCR,Pending,15,False
+TXN-000555,USR-7211,2024-06-28,Clash of Clans,PC,500,49,0.15,41.65,Bank Transfer,Region XI,Pending,13,True
+TXN-000556,USR-6363,2024-08-16,PUBG Mobile,Console,6000,999,0.15,849.15,Convenience Store,Region III,Refunded,28,False
+TXN-000557,USR-4467,2024-01-22,Free Fire,iOS,2180,899,0.05,854.05,Debit Card,Region XI,Refunded,16,False
+TXN-000558,USR-8449,2024-06-29,PUBG Mobile,Console,300,329,0.0,329.0,Debit Card,Region X,Completed,17,True
+TXN-000559,USR-6355,2024-11-10,Call of Duty Mobile,PC,80,49,0.0,49.0,GCash,Region XI,Completed,16,True
+TXN-000560,USR-6529,2024-08-10,Mobile Legends,Android,257,79,0.05,75.05,Convenience Store,Region VII,Completed,21,False
+TXN-000561,USR-7211,2024-05-20,Genshin Impact,PC,300,329,0.0,329.0,Convenience Store,Region IV-A,Refunded,41,True
+TXN-000562,USR-5558,2024-11-23,Valorant,PC,1000,159,0.1,143.1,Debit Card,NCR,Pending,24,False
+TXN-000563,USR-7906,2024-01-30,Valorant,Console,11000,1749,0.0,1749.0,Convenience Store,Region VII,Pending,31,False
+TXN-000564,USR-5133,2024-02-08,Free Fire,PC,2180,899,0.05,854.05,Bank Transfer,Region X,Completed,15,False
+TXN-000565,USR-2341,2024-12-09,Free Fire,Console,720,299,0.0,299.0,Maya,Region X,Pending,33,False
+TXN-000566,USR-8705,2024-11-22,Genshin Impact,Android,60,79,0.15,67.15,Convenience Store,Region X,Pending,35,False
+TXN-000567,USR-1317,2024-07-26,Free Fire,PC,2180,899,0.0,899.0,GCash,NCR,Completed,28,True
+TXN-000568,USR-9837,2024-07-05,PUBG Mobile,iOS,3000,499,0.0,499.0,Convenience Store,Region IV-A,Failed,31,False
+TXN-000569,USR-1853,2024-09-19,Call of Duty Mobile,iOS,800,429,0.1,386.1,Bank Transfer,Region I,Completed,21,False
+TXN-000570,USR-6733,2024-12-13,Free Fire,Console,720,299,0.0,299.0,Bank Transfer,Region I,Completed,38,False
+TXN-000571,USR-4673,2024-03-22,Valorant,PC,5350,849,0.1,764.1,Bank Transfer,Region III,Pending,43,False
+TXN-000572,USR-2124,2024-01-16,Valorant,iOS,475,79,0.05,75.05,Credit Card,Region I,Refunded,20,False
+TXN-000573,USR-1659,2024-03-14,Call of Duty Mobile,iOS,2000,1099,0.0,1099.0,Convenience Store,NCR,Completed,17,True
+TXN-000574,USR-1508,2024-11-07,Mobile Legends,Console,86,29,0.0,29.0,Maya,Region I,Pending,17,False
+TXN-000575,USR-5051,2024-12-13,PUBG Mobile,PC,600,99,0.05,94.05,Convenience Store,Region I,Completed,29,False
+TXN-000576,USR-4266,2024-08-12,PUBG Mobile,iOS,1500,249,0.05,236.55,GCash,NCR,Pending,26,False
+TXN-000577,USR-1333,2024-01-18,Call of Duty Mobile,PC,400,219,0.0,219.0,Bank Transfer,Region I,Completed,44,False
+TXN-000578,USR-3496,2024-03-05,Valorant,Console,3650,589,0.0,589.0,Bank Transfer,Region I,Completed,35,False
+TXN-000579,USR-4908,2024-02-04,Valorant,PC,475,79,0.0,79.0,Credit Card,Region X,Completed,27,True
+TXN-000580,USR-3068,2024-04-30,Clash of Clans,Android,10000,999,0.0,999.0,Debit Card,Region XI,Refunded,41,False
+TXN-000581,USR-8758,2024-11-26,Call of Duty Mobile,iOS,800,429,0.15,364.65,Credit Card,Region III,Failed,32,False
+TXN-000582,USR-2874,2024-07-06,Call of Duty Mobile,Android,2000,1099,0.05,1044.05,Convenience Store,Region XI,Pending,36,False
+TXN-000583,USR-4571,2024-07-04,Roblox,PC,800,429,0.0,429.0,Maya,NCR,Refunded,31,False
+TXN-000584,USR-8619,2024-07-15,PUBG Mobile,Console,60,79,0.0,79.0,Credit Card,Region III,Failed,28,False
+TXN-000585,USR-5198,2024-10-17,PUBG Mobile,Android,60,79,0.15,67.15,Debit Card,Region IV-A,Pending,30,False
+TXN-000586,USR-7043,2024-01-17,Mobile Legends,Android,86,29,0.0,29.0,Credit Card,Region VI,Failed,33,False
+TXN-000587,USR-3749,2024-11-05,Clash of Clans,Console,10000,999,0.0,999.0,Credit Card,Region VI,Completed,45,False
+TXN-000588,USR-2876,2024-03-19,Valorant,iOS,1000,159,0.0,159.0,Maya,Region III,Refunded,19,False
+TXN-000589,USR-3683,2024-12-13,Valorant,Console,2050,329,0.0,329.0,Convenience Store,Region III,Completed,16,True
+TXN-000590,USR-6096,2024-08-18,PUBG Mobile,Android,300,329,0.0,329.0,GCash,Region VI,Completed,35,True
+TXN-000591,USR-2771,2024-07-08,PUBG Mobile,iOS,300,329,0.05,312.55,Credit Card,NCR,Failed,39,False
+TXN-000592,USR-1420,2024-07-09,Call of Duty Mobile,PC,800,429,0.0,429.0,Credit Card,Region IV-A,Pending,44,False
+TXN-000593,USR-6111,2024-08-15,Clash of Clans,Android,500,49,0.0,49.0,Credit Card,Region I,Completed,30,False
+TXN-000594,USR-7149,2024-02-09,PUBG Mobile,PC,300,329,0.15,279.65,Convenience Store,Region X,Completed,18,False
+TXN-000595,USR-7498,2024-10-20,Call of Duty Mobile,Console,800,429,0.05,407.55,Convenience Store,Region IV-A,Pending,26,True
+TXN-000596,USR-4249,2024-03-11,Genshin Impact,PC,1980,2199,0.05,2089.05,Bank Transfer,Region III,Refunded,21,True
+TXN-000597,USR-2245,2024-09-28,Genshin Impact,PC,6480,6499,0.1,5849.1,Maya,Region X,Refunded,27,True
+TXN-000598,USR-4978,2024-07-06,Roblox,iOS,400,219,0.0,219.0,Credit Card,Region X,Failed,32,False
+TXN-000599,USR-2669,2024-07-22,Free Fire,iOS,70,29,0.15,24.65,Bank Transfer,NCR,Refunded,26,False
+TXN-000600,USR-5941,2024-06-09,PUBG Mobile,PC,3000,499,0.0,499.0,Credit Card,Region VI,Pending,20,False
+TXN-000601,USR-2983,2024-11-28,PUBG Mobile,iOS,600,99,0.0,99.0,Bank Transfer,NCR,Completed,36,False
+TXN-000602,USR-1672,2024-05-22,Clash of Clans,Android,1200,119,0.0,119.0,Bank Transfer,Region VII,Completed,22,True
+TXN-000603,USR-6688,2024-05-07,PUBG Mobile,Android,60,79,0.0,79.0,Convenience Store,Region VII,Completed,15,False
+TXN-000604,USR-9728,2024-02-28,Mobile Legends,Console,5000,499,0.05,474.05,Bank Transfer,Region VI,Completed,28,False
+TXN-000605,USR-8018,2024-01-14,Valorant,Console,475,79,0.0,79.0,Credit Card,Region XI,Completed,41,False
+TXN-000606,USR-7071,2024-04-05,PUBG Mobile,PC,600,99,0.0,99.0,GCash,Region VII,Completed,42,False
+TXN-000607,USR-2129,2024-09-12,Mobile Legends,PC,706,219,0.0,219.0,Convenience Store,Region III,Failed,20,False
+TXN-000608,USR-9289,2024-09-22,Clash of Clans,Android,500,49,0.0,49.0,Convenience Store,Region I,Completed,14,True
+TXN-000609,USR-6590,2024-07-17,Free Fire,PC,355,149,0.0,149.0,Credit Card,Region VII,Pending,44,False
+TXN-000610,USR-1207,2024-10-14,Call of Duty Mobile,Android,400,219,0.05,208.05,Debit Card,Region VII,Failed,15,False
+TXN-000611,USR-7882,2024-03-01,Clash of Clans,PC,5000,499,0.05,474.05,Convenience Store,Region XI,Completed,30,True
+TXN-000612,USR-9031,2024-05-14,Call of Duty Mobile,Console,800,429,0.05,407.55,GCash,NCR,Completed,30,True
+TXN-000613,USR-2729,2024-05-13,Clash of Clans,Android,2500,249,0.1,224.1,Credit Card,Region X,Completed,37,False
+TXN-000614,USR-8102,2024-12-26,Clash of Clans,Console,5000,499,0.15,424.15,Convenience Store,Region IV-A,Refunded,32,False
+TXN-000615,USR-6934,2024-08-16,Clash of Clans,Console,500,49,0.0,49.0,Bank Transfer,Region I,Completed,18,False
+TXN-000616,USR-8532,2024-04-19,Genshin Impact,PC,60,79,0.15,67.15,Convenience Store,Region VI,Failed,16,True
+TXN-000617,USR-3506,2024-11-09,PUBG Mobile,iOS,300,329,0.05,312.55,Bank Transfer,Region III,Completed,30,False
+TXN-000618,USR-8135,2024-05-26,Clash of Clans,Console,1200,119,0.0,119.0,Maya,Region III,Completed,37,False
+TXN-000619,USR-3885,2024-12-21,Mobile Legends,Android,2195,649,0.15,551.65,Credit Card,NCR,Completed,44,False
+TXN-000620,USR-9548,2024-09-08,Genshin Impact,PC,3280,3299,0.1,2969.1,Maya,Region IV-A,Refunded,14,False
+TXN-000621,USR-5425,2024-04-12,Mobile Legends,Android,172,59,0.05,56.05,Maya,Region III,Refunded,37,False
+TXN-000622,USR-9817,2024-03-03,Valorant,PC,3650,589,0.0,589.0,Bank Transfer,NCR,Pending,37,False
+TXN-000623,USR-8921,2024-03-10,Valorant,Android,5350,849,0.1,764.1,Credit Card,Region XI,Completed,41,False
+TXN-000624,USR-8616,2024-02-07,Mobile Legends,Android,2195,649,0.1,584.1,Maya,Region XI,Failed,15,False
+TXN-000625,USR-8136,2024-08-19,Valorant,Android,3650,589,0.0,589.0,Credit Card,Region IV-A,Failed,27,True
+TXN-000626,USR-5397,2024-03-29,Valorant,iOS,475,79,0.0,79.0,Credit Card,NCR,Completed,26,False
+TXN-000627,USR-6280,2024-12-31,PUBG Mobile,Android,600,99,0.15,84.15,Convenience Store,NCR,Completed,37,False
+TXN-000628,USR-5022,2024-08-15,Call of Duty Mobile,Console,80,49,0.15,41.65,Convenience Store,Region X,Pending,24,True
+TXN-000629,USR-2419,2024-02-14,Mobile Legends,Console,257,79,0.1,71.1,Debit Card,Region III,Completed,40,False
+TXN-000630,USR-5569,2024-12-15,Mobile Legends,iOS,706,219,0.1,197.1,Convenience Store,Region IV-A,Refunded,16,False
+TXN-000631,USR-8385,2024-06-12,Free Fire,iOS,2180,899,0.0,899.0,Convenience Store,Region I,Completed,32,False
+TXN-000632,USR-4995,2024-12-07,Mobile Legends,iOS,706,219,0.0,219.0,Bank Transfer,Region I,Completed,15,True
+TXN-000633,USR-8613,2024-06-26,Roblox,iOS,80,49,0.15,41.65,Credit Card,Region XI,Refunded,35,False
+TXN-000634,USR-7209,2024-12-29,Roblox,iOS,1700,99,0.15,84.15,Convenience Store,Region XI,Completed,14,False
+TXN-000635,USR-6511,2024-02-03,Call of Duty Mobile,Android,80,49,0.15,41.65,Bank Transfer,Region X,Completed,34,False
+TXN-000636,USR-1470,2024-10-08,Mobile Legends,Android,706,219,0.15,186.15,Bank Transfer,Region I,Refunded,29,False
+TXN-000637,USR-9098,2024-10-04,Genshin Impact,PC,6480,6499,0.15,5524.15,Debit Card,Region IV-A,Pending,26,True
+TXN-000638,USR-6325,2024-05-28,Mobile Legends,Android,172,59,0.0,59.0,GCash,NCR,Refunded,14,False
+TXN-000639,USR-3979,2024-06-02,PUBG Mobile,PC,60,79,0.0,79.0,Credit Card,Region VI,Completed,34,True
+TXN-000640,USR-8988,2024-03-21,Valorant,Android,2050,329,0.0,329.0,GCash,Region IV-A,Completed,40,False
+TXN-000641,USR-4475,2024-12-30,Call of Duty Mobile,Console,4000,2149,0.05,2041.55,Credit Card,Region X,Failed,40,False
+TXN-000642,USR-6813,2024-12-29,Free Fire,iOS,2180,899,0.0,899.0,Maya,Region VI,Refunded,16,True
+TXN-000643,USR-5232,2024-12-24,Mobile Legends,PC,5000,499,0.05,474.05,Bank Transfer,Region VI,Completed,19,False
+TXN-000644,USR-6576,2024-11-22,PUBG Mobile,iOS,60,79,0.0,79.0,GCash,Region VI,Pending,37,False
+TXN-000645,USR-5581,2024-03-30,Mobile Legends,PC,172,59,0.0,59.0,Convenience Store,NCR,Failed,31,False
+TXN-000646,USR-5526,2024-07-04,Genshin Impact,PC,3280,3299,0.15,2804.15,Convenience Store,Region VII,Failed,42,True
+TXN-000647,USR-1166,2024-09-17,Genshin Impact,iOS,6480,6499,0.05,6174.05,Credit Card,NCR,Completed,40,True
+TXN-000648,USR-9464,2024-04-24,Call of Duty Mobile,Console,400,219,0.0,219.0,GCash,Region VI,Completed,29,True
+TXN-000649,USR-4130,2024-03-03,PUBG Mobile,iOS,600,99,0.1,89.1,Maya,Region IV-A,Pending,23,False
+TXN-000650,USR-2402,2024-04-12,PUBG Mobile,Console,3000,499,0.15,424.15,Debit Card,Region VII,Completed,37,True
+TXN-000651,USR-4954,2024-03-12,Valorant,Android,3650,589,0.0,589.0,Maya,Region III,Refunded,42,True
+TXN-000652,USR-7658,2024-05-01,Valorant,Android,3650,589,0.05,559.55,Maya,Region III,Completed,28,False
+TXN-000653,USR-9004,2024-09-09,Mobile Legends,Android,86,29,0.0,29.0,Debit Card,NCR,Refunded,21,True
+TXN-000654,USR-4937,2024-01-14,Roblox,PC,10000,999,0.15,849.15,Convenience Store,Region XI,Pending,13,False
+TXN-000655,USR-8800,2024-07-03,Roblox,Console,4500,99,0.05,94.05,Debit Card,Region X,Pending,30,False
+TXN-000656,USR-9041,2024-10-10,Free Fire,Console,140,59,0.15,50.15,Debit Card,Region XI,Completed,30,False
+TXN-000657,USR-8342,2024-10-20,Genshin Impact,iOS,300,329,0.1,296.1,Credit Card,NCR,Refunded,18,False
+TXN-000658,USR-1282,2024-07-07,Free Fire,PC,355,149,0.0,149.0,Credit Card,Region I,Pending,28,False
+TXN-000659,USR-2524,2024-08-27,Valorant,iOS,5350,849,0.0,849.0,Maya,Region XI,Refunded,31,False
+TXN-000660,USR-5820,2024-10-09,Clash of Clans,Console,1200,119,0.0,119.0,Credit Card,Region VI,Pending,34,False
+TXN-000661,USR-4630,2024-03-07,Roblox,Console,400,219,0.15,186.15,Debit Card,Region I,Refunded,38,False
+TXN-000662,USR-7625,2024-11-09,Call of Duty Mobile,Console,4000,2149,0.0,2149.0,Debit Card,Region VII,Completed,15,True
+TXN-000663,USR-4986,2024-02-14,Free Fire,PC,720,299,0.05,284.05,Convenience Store,Region VI,Refunded,30,False
+TXN-000664,USR-6016,2024-02-03,Clash of Clans,Console,10000,999,0.15,849.15,Debit Card,Region IV-A,Pending,36,False
+TXN-000665,USR-7046,2024-06-07,Free Fire,Android,720,299,0.1,269.1,GCash,Region XI,Completed,30,False
+TXN-000666,USR-8753,2024-07-22,Mobile Legends,Console,86,29,0.0,29.0,Convenience Store,Region XI,Completed,29,False
+TXN-000667,USR-9698,2024-09-02,Valorant,Android,475,79,0.1,71.1,Bank Transfer,Region X,Completed,13,True
+TXN-000668,USR-6632,2024-09-26,Genshin Impact,Android,1980,2199,0.05,2089.05,Bank Transfer,Region XI,Completed,20,True
+TXN-000669,USR-7971,2024-07-29,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,GCash,Region VII,Completed,32,False
+TXN-000670,USR-6419,2024-07-28,PUBG Mobile,iOS,600,99,0.0,99.0,Credit Card,Region I,Completed,33,False
+TXN-000671,USR-6764,2024-10-21,Free Fire,PC,5600,2299,0.0,2299.0,Bank Transfer,Region VII,Completed,29,True
+TXN-000672,USR-8434,2024-02-07,Valorant,Android,1000,159,0.0,159.0,Credit Card,Region VI,Completed,24,True
+TXN-000673,USR-5438,2024-03-05,Free Fire,Android,70,29,0.15,24.65,GCash,Region X,Refunded,41,False
+TXN-000674,USR-6023,2024-06-11,Roblox,PC,80,49,0.1,44.1,Maya,Region III,Completed,42,False
+TXN-000675,USR-5118,2024-11-24,Valorant,PC,3650,589,0.0,589.0,Debit Card,Region IV-A,Pending,14,False
+TXN-000676,USR-4777,2024-02-07,Genshin Impact,Android,980,1099,0.0,1099.0,Convenience Store,Region III,Refunded,41,True
+TXN-000677,USR-2976,2024-08-18,Clash of Clans,Console,10000,999,0.0,999.0,Bank Transfer,NCR,Failed,13,False
+TXN-000678,USR-4155,2024-08-26,Mobile Legends,Console,257,79,0.0,79.0,GCash,Region VII,Completed,42,False
+TXN-000679,USR-6169,2024-12-14,PUBG Mobile,Android,6000,999,0.0,999.0,Credit Card,Region VI,Completed,15,False
+TXN-000680,USR-2958,2024-09-21,Clash of Clans,Android,5000,499,0.0,499.0,Maya,Region I,Refunded,35,True
+TXN-000681,USR-9779,2024-06-25,Free Fire,PC,355,149,0.1,134.1,Credit Card,Region III,Pending,43,False
+TXN-000682,USR-4033,2024-03-06,Roblox,iOS,10000,999,0.0,999.0,Convenience Store,Region XI,Completed,26,False
+TXN-000683,USR-4138,2024-10-09,Free Fire,Android,140,59,0.15,50.15,Debit Card,Region VII,Pending,39,False
+TXN-000684,USR-4545,2024-11-23,Call of Duty Mobile,PC,4000,2149,0.05,2041.55,Credit Card,NCR,Completed,16,False
+TXN-000685,USR-8933,2024-10-27,Valorant,PC,5350,849,0.15,721.65,Debit Card,Region IV-A,Failed,18,False
+TXN-000686,USR-5530,2024-04-03,PUBG Mobile,Android,600,99,0.05,94.05,Debit Card,Region VI,Failed,30,False
+TXN-000687,USR-9595,2024-03-07,PUBG Mobile,Console,60,79,0.05,75.05,Credit Card,Region III,Completed,33,True
+TXN-000688,USR-5636,2024-08-09,Free Fire,Console,140,59,0.05,56.05,Debit Card,Region I,Completed,17,True
+TXN-000689,USR-2647,2024-09-14,Call of Duty Mobile,PC,8000,4299,0.0,4299.0,GCash,Region I,Pending,41,False
+TXN-000690,USR-4180,2024-01-29,Free Fire,PC,2180,899,0.0,899.0,GCash,Region IV-A,Completed,24,False
+TXN-000691,USR-5853,2024-03-04,Valorant,Android,5350,849,0.1,764.1,Maya,NCR,Refunded,29,False
+TXN-000692,USR-4727,2024-09-22,Mobile Legends,PC,86,29,0.05,27.55,Debit Card,Region IV-A,Completed,30,False
+TXN-000693,USR-6912,2024-03-19,Clash of Clans,iOS,2500,249,0.1,224.1,Credit Card,Region XI,Failed,29,False
+TXN-000694,USR-3939,2024-06-04,Mobile Legends,Android,86,29,0.0,29.0,Convenience Store,Region VI,Completed,44,True
+TXN-000695,USR-5952,2024-03-25,Genshin Impact,PC,1980,2199,0.0,2199.0,Convenience Store,NCR,Pending,21,False
+TXN-000696,USR-1231,2024-03-23,Genshin Impact,Console,6480,6499,0.0,6499.0,Maya,Region IV-A,Completed,27,True
+TXN-000697,USR-9751,2024-06-14,Call of Duty Mobile,iOS,80,49,0.05,46.55,GCash,Region VII,Refunded,24,True
+TXN-000698,USR-3073,2024-12-29,PUBG Mobile,PC,300,329,0.05,312.55,Debit Card,Region XI,Pending,22,False
+TXN-000699,USR-5494,2024-04-25,Call of Duty Mobile,Android,8000,4299,0.0,4299.0,GCash,Region X,Completed,16,False
+TXN-000700,USR-1745,2024-06-26,Roblox,iOS,4500,99,0.0,99.0,Credit Card,Region VI,Pending,27,False
+TXN-000701,USR-1893,2024-09-22,Free Fire,Android,355,149,0.1,134.1,Convenience Store,Region III,Refunded,20,False
+TXN-000702,USR-5786,2024-05-25,Call of Duty Mobile,Android,2000,1099,0.1,989.1,Debit Card,Region VI,Completed,15,False
+TXN-000703,USR-3068,2024-02-10,Clash of Clans,iOS,1200,119,0.0,119.0,Convenience Store,Region X,Completed,24,False
+TXN-000704,USR-9042,2024-05-08,Mobile Legends,iOS,2195,649,0.1,584.1,Debit Card,Region VII,Completed,45,True
+TXN-000705,USR-2680,2024-04-10,Roblox,PC,4500,99,0.05,94.05,Credit Card,Region VII,Completed,41,False
+TXN-000706,USR-1200,2024-11-21,Mobile Legends,PC,257,79,0.05,75.05,Credit Card,NCR,Pending,33,True
+TXN-000707,USR-5658,2024-10-09,Free Fire,Android,5600,2299,0.0,2299.0,Bank Transfer,Region III,Completed,15,False
+TXN-000708,USR-8690,2024-05-20,Clash of Clans,PC,2500,249,0.15,211.65,Credit Card,Region III,Failed,27,False
+TXN-000709,USR-8843,2024-03-05,Clash of Clans,Console,20000,1999,0.15,1699.15,GCash,Region VII,Completed,16,False
+TXN-000710,USR-8216,2024-11-16,Call of Duty Mobile,Console,800,429,0.15,364.65,Maya,Region VI,Completed,29,True
+TXN-000711,USR-6582,2024-06-04,Genshin Impact,Android,6480,6499,0.05,6174.05,Maya,Region X,Completed,29,False
+TXN-000712,USR-4020,2024-11-10,Valorant,iOS,3650,589,0.15,500.65,Maya,Region VII,Refunded,14,False
+TXN-000713,USR-1841,2024-09-30,PUBG Mobile,Console,600,99,0.0,99.0,GCash,Region VI,Completed,35,False
+TXN-000714,USR-5136,2024-02-17,Call of Duty Mobile,PC,400,219,0.15,186.15,Convenience Store,Region X,Completed,15,False
+TXN-000715,USR-8827,2024-09-14,Call of Duty Mobile,PC,8000,4299,0.1,3869.1,Bank Transfer,NCR,Completed,28,True
+TXN-000716,USR-2869,2024-11-24,Valorant,iOS,2050,329,0.0,329.0,GCash,Region XI,Completed,35,False
+TXN-000717,USR-2070,2024-03-27,Roblox,iOS,800,429,0.0,429.0,Maya,Region XI,Failed,19,False
+TXN-000718,USR-7565,2024-10-30,Free Fire,PC,140,59,0.0,59.0,Debit Card,Region I,Completed,17,False
+TXN-000719,USR-9056,2024-10-24,Mobile Legends,iOS,706,219,0.0,219.0,GCash,Region XI,Refunded,45,True
+TXN-000720,USR-2213,2024-03-19,Mobile Legends,iOS,2195,649,0.15,551.65,Debit Card,NCR,Refunded,41,False
+TXN-000721,USR-1878,2024-03-28,Clash of Clans,iOS,2500,249,0.0,249.0,Credit Card,Region XI,Pending,20,False
+TXN-000722,USR-3485,2024-12-03,Clash of Clans,Console,500,49,0.1,44.1,Debit Card,Region IV-A,Refunded,45,True
+TXN-000723,USR-3444,2024-11-15,Free Fire,iOS,5600,2299,0.05,2184.05,Credit Card,Region X,Completed,17,False
+TXN-000724,USR-5978,2024-11-05,Genshin Impact,Android,300,329,0.0,329.0,GCash,Region VI,Completed,28,False
+TXN-000725,USR-2395,2024-06-21,Roblox,PC,10000,999,0.05,949.05,Credit Card,NCR,Refunded,26,False
+TXN-000726,USR-5066,2024-10-15,PUBG Mobile,Android,60,79,0.15,67.15,GCash,Region III,Completed,33,True
+TXN-000727,USR-2940,2024-01-22,Valorant,iOS,5350,849,0.1,764.1,Maya,Region VI,Failed,36,False
+TXN-000728,USR-7818,2024-01-15,Valorant,Console,3650,589,0.1,530.1,Debit Card,Region IV-A,Completed,39,True
+TXN-000729,USR-4697,2024-02-11,Genshin Impact,Console,60,79,0.0,79.0,Maya,Region VII,Completed,17,True
+TXN-000730,USR-9561,2024-01-24,Call of Duty Mobile,Android,80,49,0.15,41.65,GCash,Region XI,Completed,40,False
+TXN-000731,USR-7232,2024-11-24,Clash of Clans,PC,20000,1999,0.05,1899.05,Credit Card,Region III,Completed,31,False
+TXN-000732,USR-8381,2024-10-22,Free Fire,PC,140,59,0.1,53.1,Convenience Store,Region XI,Failed,22,True
+TXN-000733,USR-8253,2024-05-15,Free Fire,PC,720,299,0.1,269.1,Maya,Region III,Pending,14,False
+TXN-000734,USR-5871,2024-11-29,Clash of Clans,Console,10000,999,0.0,999.0,Credit Card,NCR,Completed,33,False
+TXN-000735,USR-8025,2024-04-17,Mobile Legends,Console,5000,499,0.15,424.15,Convenience Store,Region VI,Failed,36,False
+TXN-000736,USR-6003,2024-10-19,Roblox,PC,10000,999,0.0,999.0,Convenience Store,Region IV-A,Pending,34,False
+TXN-000737,USR-1986,2024-08-01,Mobile Legends,Console,706,219,0.05,208.05,GCash,Region VI,Completed,39,False
+TXN-000738,USR-2625,2024-11-12,Valorant,PC,3650,589,0.0,589.0,Maya,Region I,Refunded,36,False
+TXN-000739,USR-4404,2024-11-23,Valorant,Console,5350,849,0.0,849.0,Bank Transfer,Region IV-A,Completed,43,True
+TXN-000740,USR-4457,2024-01-16,Free Fire,Android,70,29,0.05,27.55,Maya,NCR,Failed,31,True
+TXN-000741,USR-5335,2024-09-11,Mobile Legends,Android,5000,499,0.1,449.1,Debit Card,Region X,Completed,14,True
+TXN-000742,USR-2330,2024-11-17,Free Fire,iOS,5600,2299,0.05,2184.05,Bank Transfer,Region IV-A,Pending,23,True
+TXN-000743,USR-3573,2024-10-06,Mobile Legends,Console,86,29,0.0,29.0,GCash,Region VI,Refunded,36,False
+TXN-000744,USR-4929,2024-05-28,Call of Duty Mobile,PC,4000,2149,0.0,2149.0,Bank Transfer,Region IV-A,Completed,15,False
+TXN-000745,USR-3847,2024-11-24,Genshin Impact,PC,60,79,0.05,75.05,Maya,Region XI,Completed,31,True
+TXN-000746,USR-2229,2024-06-03,Roblox,Android,10000,999,0.0,999.0,Maya,Region III,Completed,22,True
+TXN-000747,USR-3564,2024-09-04,PUBG Mobile,iOS,1500,249,0.0,249.0,Maya,Region IV-A,Refunded,14,False
+TXN-000748,USR-1043,2024-05-05,Genshin Impact,Console,6480,6499,0.05,6174.05,Debit Card,NCR,Pending,19,False
+TXN-000749,USR-7693,2024-12-16,Genshin Impact,PC,60,79,0.05,75.05,Convenience Store,Region III,Failed,26,False
+TXN-000750,USR-8381,2024-07-26,Valorant,Console,2050,329,0.15,279.65,Debit Card,NCR,Completed,33,False
+TXN-000751,USR-8699,2024-06-01,PUBG Mobile,Android,1500,249,0.15,211.65,Bank Transfer,Region XI,Refunded,45,False
+TXN-000752,USR-5771,2024-08-20,Valorant,PC,5350,849,0.15,721.65,Convenience Store,Region VI,Completed,45,False
+TXN-000753,USR-1534,2024-02-07,Mobile Legends,Android,257,79,0.05,75.05,Debit Card,Region X,Refunded,35,False
+TXN-000754,USR-4792,2024-12-18,Clash of Clans,iOS,5000,499,0.0,499.0,Debit Card,Region III,Refunded,26,False
+TXN-000755,USR-5720,2024-01-31,Genshin Impact,Android,300,329,0.0,329.0,Maya,Region IV-A,Failed,37,False
+TXN-000756,USR-5632,2024-03-21,Call of Duty Mobile,Android,8000,4299,0.0,4299.0,Debit Card,Region VII,Completed,15,False
+TXN-000757,USR-8438,2024-08-13,Roblox,Console,80,49,0.1,44.1,Debit Card,Region VI,Pending,22,False
+TXN-000758,USR-2166,2024-07-31,Genshin Impact,Console,60,79,0.0,79.0,Credit Card,Region IV-A,Failed,37,False
+TXN-000759,USR-4824,2024-09-04,Clash of Clans,PC,5000,499,0.0,499.0,Credit Card,Region IV-A,Refunded,18,False
+TXN-000760,USR-5334,2024-08-25,Valorant,Console,2050,329,0.15,279.65,GCash,Region VI,Failed,17,False
+TXN-000761,USR-4241,2024-04-14,Call of Duty Mobile,Android,400,219,0.0,219.0,Convenience Store,NCR,Refunded,27,False
+TXN-000762,USR-7965,2024-06-23,Roblox,Android,1700,99,0.0,99.0,Debit Card,Region X,Completed,45,True
+TXN-000763,USR-2880,2024-11-06,Mobile Legends,PC,86,29,0.05,27.55,Maya,Region XI,Failed,39,False
+TXN-000764,USR-9922,2024-03-14,PUBG Mobile,PC,300,329,0.15,279.65,Debit Card,Region X,Completed,20,False
+TXN-000765,USR-4683,2024-06-09,Free Fire,Console,5600,2299,0.0,2299.0,Maya,Region III,Pending,16,False
+TXN-000766,USR-3441,2024-06-12,Free Fire,Android,70,29,0.0,29.0,Credit Card,NCR,Refunded,43,False
+TXN-000767,USR-5352,2024-06-25,PUBG Mobile,PC,600,99,0.05,94.05,Maya,Region VII,Completed,41,False
+TXN-000768,USR-3330,2024-07-23,Clash of Clans,Console,20000,1999,0.0,1999.0,Debit Card,Region VI,Completed,33,True
+TXN-000769,USR-2169,2024-03-07,Valorant,Android,11000,1749,0.0,1749.0,Convenience Store,NCR,Completed,30,False
+TXN-000770,USR-1977,2024-07-08,Mobile Legends,Console,257,79,0.0,79.0,Debit Card,Region IV-A,Completed,25,False
+TXN-000771,USR-3718,2024-09-20,Valorant,Android,1000,159,0.0,159.0,Bank Transfer,NCR,Failed,31,False
+TXN-000772,USR-6039,2024-10-14,Mobile Legends,iOS,86,29,0.0,29.0,Debit Card,Region VI,Failed,28,True
+TXN-000773,USR-5728,2024-02-24,PUBG Mobile,Android,3000,499,0.1,449.1,Debit Card,Region VI,Completed,34,False
+TXN-000774,USR-8195,2024-06-12,Mobile Legends,PC,5000,499,0.15,424.15,Maya,Region IV-A,Completed,28,False
+TXN-000775,USR-3037,2024-05-03,Mobile Legends,PC,257,79,0.1,71.1,Credit Card,Region X,Refunded,36,True
+TXN-000776,USR-8679,2024-08-26,Genshin Impact,Console,6480,6499,0.0,6499.0,Debit Card,NCR,Completed,27,False
+TXN-000777,USR-5982,2024-03-03,Clash of Clans,iOS,1200,119,0.0,119.0,Convenience Store,Region VI,Completed,42,False
+TXN-000778,USR-7594,2024-05-16,Free Fire,Console,140,59,0.0,59.0,Bank Transfer,Region I,Completed,33,False
+TXN-000779,USR-5460,2024-08-18,Clash of Clans,Console,5000,499,0.1,449.1,Maya,NCR,Pending,20,False
+TXN-000780,USR-9199,2024-05-06,Mobile Legends,Android,257,79,0.05,75.05,Debit Card,Region VI,Completed,28,True
+TXN-000781,USR-9847,2024-03-13,PUBG Mobile,PC,60,79,0.0,79.0,Convenience Store,Region I,Pending,41,False
+TXN-000782,USR-9090,2024-02-19,Valorant,Android,2050,329,0.1,296.1,Bank Transfer,Region III,Failed,39,False
+TXN-000783,USR-8172,2024-01-26,Valorant,Console,3650,589,0.05,559.55,Bank Transfer,Region III,Completed,36,True
+TXN-000784,USR-2317,2024-05-28,Free Fire,PC,5600,2299,0.0,2299.0,Bank Transfer,Region IV-A,Completed,18,False
+TXN-000785,USR-1653,2024-07-15,Free Fire,iOS,5600,2299,0.1,2069.1,Convenience Store,Region XI,Pending,35,False
+TXN-000786,USR-8078,2024-11-11,Clash of Clans,PC,10000,999,0.15,849.15,GCash,Region VI,Pending,45,False
+TXN-000787,USR-6280,2024-08-02,Genshin Impact,PC,300,329,0.05,312.55,Maya,Region I,Completed,17,False
+TXN-000788,USR-5102,2024-05-07,PUBG Mobile,PC,60,79,0.0,79.0,Credit Card,Region IV-A,Failed,36,True
+TXN-000789,USR-1423,2024-03-22,Roblox,iOS,400,219,0.1,197.1,Maya,Region III,Completed,43,True
+TXN-000790,USR-2496,2024-06-16,Mobile Legends,iOS,5000,499,0.05,474.05,Convenience Store,NCR,Completed,27,False
+TXN-000791,USR-4750,2024-10-22,Valorant,PC,3650,589,0.0,589.0,Convenience Store,Region X,Completed,41,False
+TXN-000792,USR-1339,2024-06-09,Mobile Legends,Console,86,29,0.15,24.65,Bank Transfer,Region XI,Pending,39,False
+TXN-000793,USR-5415,2024-04-07,Free Fire,Android,355,149,0.05,141.55,Credit Card,NCR,Pending,27,False
+TXN-000794,USR-1659,2024-03-22,Roblox,iOS,4500,99,0.15,84.15,Bank Transfer,Region XI,Failed,21,False
+TXN-000795,USR-3870,2024-09-12,Mobile Legends,Console,2195,649,0.0,649.0,Bank Transfer,Region XI,Failed,28,False
+TXN-000796,USR-8708,2024-09-20,Call of Duty Mobile,Android,2000,1099,0.05,1044.05,Debit Card,Region IV-A,Refunded,39,False
+TXN-000797,USR-9502,2024-08-27,Clash of Clans,iOS,1200,119,0.0,119.0,Bank Transfer,Region X,Failed,21,False
+TXN-000798,USR-8245,2024-09-12,PUBG Mobile,Console,3000,499,0.1,449.1,Maya,Region VI,Completed,29,False
+TXN-000799,USR-5557,2024-06-06,PUBG Mobile,iOS,300,329,0.0,329.0,Maya,Region XI,Completed,31,True
+TXN-000800,USR-3973,2024-09-11,Genshin Impact,Console,6480,6499,0.05,6174.05,GCash,Region III,Completed,34,True
+TXN-000801,USR-8141,2024-01-12,Mobile Legends,Console,5000,499,0.0,499.0,Convenience Store,Region IV-A,Pending,33,False
+TXN-000802,USR-9056,2024-02-16,Call of Duty Mobile,Android,4000,2149,0.0,2149.0,Maya,Region X,Completed,20,False
+TXN-000803,USR-2494,2024-07-20,Genshin Impact,Console,6480,6499,0.15,5524.15,Maya,Region XI,Completed,18,True
+TXN-000804,USR-8700,2024-09-15,Genshin Impact,iOS,6480,6499,0.0,6499.0,GCash,NCR,Failed,39,False
+TXN-000805,USR-6700,2024-08-22,PUBG Mobile,Android,3000,499,0.1,449.1,GCash,NCR,Failed,39,False
+TXN-000806,USR-7690,2024-05-03,Valorant,PC,5350,849,0.0,849.0,Convenience Store,Region X,Completed,45,False
+TXN-000807,USR-6460,2024-04-20,Free Fire,iOS,140,59,0.15,50.15,Maya,NCR,Refunded,22,False
+TXN-000808,USR-6260,2024-10-25,Genshin Impact,Android,60,79,0.1,71.1,Credit Card,Region VII,Completed,44,False
+TXN-000809,USR-2713,2024-06-29,Clash of Clans,Android,10000,999,0.05,949.05,Bank Transfer,NCR,Failed,25,True
+TXN-000810,USR-3634,2024-01-25,Clash of Clans,PC,1200,119,0.15,101.15,Credit Card,Region VII,Completed,24,False
+TXN-000811,USR-6403,2024-01-26,PUBG Mobile,Console,6000,999,0.0,999.0,Bank Transfer,Region I,Failed,42,False
+TXN-000812,USR-7744,2024-05-24,Valorant,PC,475,79,0.1,71.1,Maya,Region X,Completed,13,False
+TXN-000813,USR-9117,2024-09-10,Roblox,iOS,400,219,0.0,219.0,Maya,Region I,Completed,23,False
+TXN-000814,USR-5722,2024-11-01,PUBG Mobile,iOS,600,99,0.0,99.0,GCash,Region I,Pending,20,True
+TXN-000815,USR-7561,2024-11-30,Free Fire,Android,2180,899,0.0,899.0,Convenience Store,Region VII,Refunded,39,False
+TXN-000816,USR-1601,2024-12-10,Clash of Clans,PC,1200,119,0.0,119.0,Maya,Region IV-A,Pending,29,False
+TXN-000817,USR-8451,2024-08-28,Mobile Legends,iOS,2195,649,0.0,649.0,Debit Card,Region IV-A,Completed,43,True
+TXN-000818,USR-2442,2024-05-26,Roblox,PC,10000,999,0.0,999.0,Debit Card,Region III,Completed,19,False
+TXN-000819,USR-6153,2024-10-01,Valorant,PC,2050,329,0.05,312.55,GCash,Region VI,Failed,21,False
+TXN-000820,USR-5135,2024-01-05,Valorant,iOS,1000,159,0.0,159.0,Convenience Store,Region VI,Completed,15,True
+TXN-000821,USR-6296,2024-02-25,Mobile Legends,Android,5000,499,0.15,424.15,Convenience Store,NCR,Failed,40,True
+TXN-000822,USR-2899,2024-08-08,Genshin Impact,Android,60,79,0.1,71.1,GCash,Region X,Failed,14,False
+TXN-000823,USR-7622,2024-03-09,PUBG Mobile,PC,6000,999,0.0,999.0,Bank Transfer,Region VI,Refunded,23,True
+TXN-000824,USR-9431,2024-05-15,Call of Duty Mobile,Android,8000,4299,0.0,4299.0,Maya,Region XI,Failed,17,True
+TXN-000825,USR-1018,2024-07-06,Valorant,PC,5350,849,0.1,764.1,Maya,NCR,Failed,21,True
+TXN-000826,USR-9889,2024-07-25,Genshin Impact,Console,3280,3299,0.15,2804.15,GCash,Region VI,Failed,45,False
+TXN-000827,USR-8569,2024-07-06,Free Fire,Android,355,149,0.1,134.1,Bank Transfer,Region I,Completed,37,False
+TXN-000828,USR-7770,2024-01-24,Clash of Clans,Android,20000,1999,0.0,1999.0,Bank Transfer,NCR,Refunded,40,True
+TXN-000829,USR-1888,2024-07-24,Call of Duty Mobile,Console,4000,2149,0.1,1934.1,Convenience Store,Region IV-A,Completed,35,True
+TXN-000830,USR-4073,2024-01-27,Clash of Clans,PC,5000,499,0.05,474.05,Bank Transfer,Region I,Refunded,21,False
+TXN-000831,USR-9494,2024-10-18,Clash of Clans,iOS,500,49,0.0,49.0,Credit Card,Region VI,Completed,38,False
+TXN-000832,USR-6927,2024-10-14,Free Fire,Console,720,299,0.15,254.15,Bank Transfer,Region VII,Pending,28,False
+TXN-000833,USR-9167,2024-04-09,Genshin Impact,PC,6480,6499,0.15,5524.15,Bank Transfer,Region X,Completed,31,False
+TXN-000834,USR-8242,2024-07-04,Mobile Legends,Console,5000,499,0.0,499.0,Maya,Region III,Completed,20,False
+TXN-000835,USR-1845,2024-10-10,Free Fire,PC,5600,2299,0.05,2184.05,Debit Card,Region X,Failed,34,True
+TXN-000836,USR-4335,2024-05-27,PUBG Mobile,Console,60,79,0.15,67.15,Debit Card,Region IV-A,Refunded,34,False
+TXN-000837,USR-5375,2024-02-07,Call of Duty Mobile,Console,800,429,0.15,364.65,GCash,Region IV-A,Completed,19,False
+TXN-000838,USR-9998,2024-07-16,Clash of Clans,Android,5000,499,0.0,499.0,Debit Card,Region III,Completed,15,False
+TXN-000839,USR-3146,2024-09-15,Call of Duty Mobile,PC,2000,1099,0.0,1099.0,Debit Card,Region X,Completed,17,False
+TXN-000840,USR-5719,2024-08-18,Valorant,iOS,2050,329,0.0,329.0,Convenience Store,Region IV-A,Pending,35,False
+TXN-000841,USR-8178,2024-10-08,Roblox,iOS,80,49,0.15,41.65,Debit Card,Region VI,Refunded,41,False
+TXN-000842,USR-8941,2024-05-23,Roblox,Android,10000,999,0.0,999.0,Credit Card,Region IV-A,Completed,39,True
+TXN-000843,USR-2989,2024-11-15,Valorant,iOS,5350,849,0.0,849.0,GCash,Region VII,Refunded,41,False
+TXN-000844,USR-1472,2024-12-14,Call of Duty Mobile,Android,2000,1099,0.0,1099.0,Debit Card,NCR,Completed,40,False
+TXN-000845,USR-4920,2024-11-08,Roblox,PC,1700,99,0.1,89.1,Convenience Store,NCR,Completed,31,False
+TXN-000846,USR-3594,2024-03-01,Mobile Legends,Console,257,79,0.0,79.0,Maya,Region VII,Pending,43,False
+TXN-000847,USR-6091,2024-03-06,Valorant,PC,5350,849,0.15,721.65,Convenience Store,Region VI,Completed,21,False
+TXN-000848,USR-1224,2024-02-19,Free Fire,PC,70,29,0.05,27.55,Convenience Store,Region IV-A,Pending,24,False
+TXN-000849,USR-7684,2024-07-20,Genshin Impact,Android,6480,6499,0.0,6499.0,Convenience Store,Region IV-A,Refunded,45,False
+TXN-000850,USR-2527,2024-07-10,PUBG Mobile,PC,300,329,0.15,279.65,Convenience Store,Region XI,Completed,18,False
+TXN-000851,USR-4681,2024-06-22,Clash of Clans,Console,500,49,0.0,49.0,Bank Transfer,Region XI,Failed,22,False
+TXN-000852,USR-2858,2024-10-12,Call of Duty Mobile,PC,800,429,0.0,429.0,Maya,Region VII,Pending,13,True
+TXN-000853,USR-8560,2024-07-06,PUBG Mobile,Android,1500,249,0.0,249.0,GCash,Region I,Failed,36,False
+TXN-000854,USR-2924,2024-03-14,Genshin Impact,iOS,3280,3299,0.0,3299.0,Maya,NCR,Refunded,42,False
+TXN-000855,USR-3522,2024-04-11,Call of Duty Mobile,Android,2000,1099,0.15,934.15,Maya,Region XI,Completed,37,False
+TXN-000856,USR-9165,2024-11-04,Free Fire,Android,355,149,0.0,149.0,Credit Card,NCR,Completed,33,False
+TXN-000857,USR-5781,2024-09-17,Clash of Clans,PC,500,49,0.15,41.65,Bank Transfer,Region IV-A,Failed,41,False
+TXN-000858,USR-9337,2024-07-24,Free Fire,Console,720,299,0.1,269.1,GCash,Region VII,Completed,24,True
+TXN-000859,USR-5479,2024-09-13,PUBG Mobile,PC,300,329,0.0,329.0,Debit Card,Region XI,Completed,45,True
+TXN-000860,USR-7807,2024-01-21,Mobile Legends,Console,257,79,0.0,79.0,Convenience Store,Region III,Completed,30,False
+TXN-000861,USR-8905,2024-01-24,Mobile Legends,PC,86,29,0.05,27.55,GCash,Region III,Completed,19,False
+TXN-000862,USR-8736,2024-01-20,Call of Duty Mobile,Android,4000,2149,0.1,1934.1,Debit Card,Region III,Completed,27,True
+TXN-000863,USR-4993,2024-03-11,Genshin Impact,Console,60,79,0.0,79.0,Credit Card,Region VII,Refunded,32,False
+TXN-000864,USR-8483,2024-12-31,Mobile Legends,PC,5000,499,0.0,499.0,Maya,NCR,Completed,44,False
+TXN-000865,USR-3369,2024-06-19,Genshin Impact,Console,300,329,0.0,329.0,Maya,Region III,Refunded,34,False
+TXN-000866,USR-7284,2024-08-30,PUBG Mobile,PC,6000,999,0.0,999.0,Convenience Store,Region I,Refunded,16,False
+TXN-000867,USR-4122,2024-09-22,Call of Duty Mobile,Console,2000,1099,0.0,1099.0,GCash,Region VII,Refunded,45,True
+TXN-000868,USR-9327,2024-08-21,Call of Duty Mobile,Android,80,49,0.0,49.0,Credit Card,Region X,Failed,40,False
+TXN-000869,USR-3236,2024-03-17,PUBG Mobile,PC,300,329,0.0,329.0,Credit Card,Region XI,Pending,31,True
+TXN-000870,USR-2143,2024-11-06,Mobile Legends,Console,172,59,0.0,59.0,Maya,Region IV-A,Completed,33,False
+TXN-000871,USR-5526,2024-09-20,PUBG Mobile,PC,300,329,0.05,312.55,Debit Card,Region I,Failed,37,False
+TXN-000872,USR-7798,2024-03-12,Genshin Impact,Android,980,1099,0.0,1099.0,Bank Transfer,Region III,Completed,33,False
+TXN-000873,USR-6568,2024-06-16,Valorant,Console,2050,329,0.0,329.0,GCash,Region I,Refunded,24,False
+TXN-000874,USR-9318,2024-11-09,Roblox,PC,80,49,0.05,46.55,Convenience Store,Region I,Refunded,22,False
+TXN-000875,USR-5377,2024-06-12,Free Fire,iOS,5600,2299,0.0,2299.0,Convenience Store,Region I,Failed,15,False
+TXN-000876,USR-1042,2024-03-24,PUBG Mobile,iOS,6000,999,0.05,949.05,GCash,Region VI,Completed,26,True
+TXN-000877,USR-5634,2024-07-20,Free Fire,Console,70,29,0.0,29.0,Bank Transfer,NCR,Failed,40,False
+TXN-000878,USR-5891,2024-11-11,Valorant,PC,475,79,0.05,75.05,Convenience Store,Region XI,Completed,30,True
+TXN-000879,USR-9022,2024-06-02,Clash of Clans,iOS,5000,499,0.0,499.0,Maya,Region IV-A,Pending,33,False
+TXN-000880,USR-3434,2024-10-30,Call of Duty Mobile,Console,2000,1099,0.05,1044.05,Credit Card,NCR,Failed,19,True
+TXN-000881,USR-8316,2024-06-21,Mobile Legends,iOS,86,29,0.15,24.65,Debit Card,Region VII,Completed,35,True
+TXN-000882,USR-9824,2024-09-16,Genshin Impact,Console,3280,3299,0.0,3299.0,Convenience Store,Region IV-A,Refunded,31,False
+TXN-000883,USR-8935,2024-09-17,PUBG Mobile,iOS,6000,999,0.0,999.0,Bank Transfer,Region VII,Refunded,23,False
+TXN-000884,USR-6654,2024-09-29,Free Fire,Console,355,149,0.15,126.65,Convenience Store,Region XI,Completed,20,False
+TXN-000885,USR-6446,2024-09-07,Clash of Clans,Console,2500,249,0.05,236.55,Debit Card,Region I,Completed,31,True
+TXN-000886,USR-9903,2024-12-28,PUBG Mobile,Console,300,329,0.05,312.55,Maya,Region XI,Completed,30,False
+TXN-000887,USR-7180,2024-10-15,Roblox,PC,80,49,0.0,49.0,Credit Card,Region VI,Completed,44,False
+TXN-000888,USR-8460,2024-06-02,Roblox,iOS,1700,99,0.15,84.15,GCash,Region IV-A,Completed,41,False
+TXN-000889,USR-6272,2024-08-31,Mobile Legends,iOS,172,59,0.05,56.05,Bank Transfer,Region I,Completed,27,False
+TXN-000890,USR-4090,2024-01-09,Mobile Legends,Console,257,79,0.0,79.0,Bank Transfer,NCR,Pending,23,True
+TXN-000891,USR-4912,2024-07-07,PUBG Mobile,Console,60,79,0.0,79.0,Bank Transfer,Region III,Failed,31,False
+TXN-000892,USR-7274,2024-06-18,Mobile Legends,Android,257,79,0.0,79.0,Maya,Region III,Refunded,29,False
+TXN-000893,USR-4826,2024-12-10,Mobile Legends,PC,2195,649,0.0,649.0,Bank Transfer,Region XI,Pending,19,True
+TXN-000894,USR-7730,2024-02-26,PUBG Mobile,PC,300,329,0.0,329.0,Convenience Store,Region VI,Completed,27,True
+TXN-000895,USR-1715,2024-08-01,Free Fire,iOS,70,29,0.15,24.65,Maya,Region VI,Failed,30,False
+TXN-000896,USR-6213,2024-10-25,Free Fire,Android,2180,899,0.1,809.1,Bank Transfer,Region VI,Completed,22,False
+TXN-000897,USR-8749,2024-06-06,Call of Duty Mobile,PC,4000,2149,0.15,1826.65,GCash,Region I,Completed,19,False
+TXN-000898,USR-7246,2024-12-18,Valorant,Android,3650,589,0.1,530.1,Credit Card,Region VII,Refunded,26,False
+TXN-000899,USR-7325,2024-11-18,Clash of Clans,PC,500,49,0.0,49.0,Maya,Region IV-A,Pending,45,True
+TXN-000900,USR-3492,2024-01-14,Mobile Legends,PC,5000,499,0.0,499.0,Convenience Store,Region XI,Failed,23,False
+TXN-000901,USR-9115,2024-11-01,Roblox,iOS,1700,99,0.0,99.0,Debit Card,Region VII,Completed,14,True
+TXN-000902,USR-1606,2024-08-30,Clash of Clans,Android,10000,999,0.0,999.0,Convenience Store,Region III,Completed,15,False
+TXN-000903,USR-3068,2024-05-15,Mobile Legends,Console,86,29,0.05,27.55,Maya,Region X,Completed,25,False
+TXN-000904,USR-9229,2024-12-01,Clash of Clans,iOS,500,49,0.1,44.1,GCash,Region IV-A,Failed,13,False
+TXN-000905,USR-6439,2024-10-23,Free Fire,Android,70,29,0.1,26.1,Convenience Store,Region VI,Completed,44,False
+TXN-000906,USR-2644,2024-10-22,Valorant,iOS,475,79,0.1,71.1,Credit Card,Region I,Completed,14,False
+TXN-000907,USR-8213,2024-04-26,PUBG Mobile,PC,1500,249,0.0,249.0,Convenience Store,Region X,Pending,36,False
+TXN-000908,USR-2633,2024-01-27,Mobile Legends,iOS,257,79,0.0,79.0,Bank Transfer,Region X,Refunded,26,True
+TXN-000909,USR-9617,2024-10-25,PUBG Mobile,PC,6000,999,0.1,899.1,Maya,Region I,Completed,31,True
+TXN-000910,USR-8486,2024-09-02,PUBG Mobile,PC,60,79,0.15,67.15,Credit Card,Region X,Pending,40,False
+TXN-000911,USR-1251,2024-03-28,Mobile Legends,PC,172,59,0.0,59.0,Bank Transfer,Region X,Refunded,41,False
+TXN-000912,USR-3361,2024-09-25,Clash of Clans,Console,500,49,0.0,49.0,GCash,Region XI,Pending,21,False
+TXN-000913,USR-7717,2024-11-18,Mobile Legends,iOS,706,219,0.0,219.0,GCash,Region XI,Completed,42,True
+TXN-000914,USR-3529,2024-11-13,Clash of Clans,Android,500,49,0.1,44.1,Maya,Region XI,Completed,31,True
+TXN-000915,USR-2225,2024-07-13,Call of Duty Mobile,PC,800,429,0.0,429.0,GCash,Region VI,Refunded,20,False
+TXN-000916,USR-8692,2024-03-16,Valorant,PC,5350,849,0.1,764.1,Credit Card,Region VI,Refunded,20,False
+TXN-000917,USR-5342,2024-12-14,Call of Duty Mobile,Android,8000,4299,0.0,4299.0,Convenience Store,NCR,Failed,41,True
+TXN-000918,USR-6546,2024-05-04,Call of Duty Mobile,PC,2000,1099,0.1,989.1,Debit Card,Region X,Completed,40,False
+TXN-000919,USR-7512,2024-01-17,Call of Duty Mobile,iOS,80,49,0.1,44.1,Maya,Region X,Completed,44,True
+TXN-000920,USR-2315,2024-10-20,Genshin Impact,Console,60,79,0.0,79.0,Convenience Store,NCR,Completed,29,False
+TXN-000921,USR-6383,2024-12-24,Clash of Clans,PC,20000,1999,0.0,1999.0,Convenience Store,Region XI,Refunded,18,True
+TXN-000922,USR-9742,2024-02-26,Genshin Impact,Console,60,79,0.0,79.0,Debit Card,Region X,Completed,21,True
+TXN-000923,USR-7226,2024-04-07,Call of Duty Mobile,iOS,4000,2149,0.0,2149.0,Maya,NCR,Completed,30,True
+TXN-000924,USR-6188,2024-01-10,Free Fire,Android,70,29,0.0,29.0,Credit Card,Region IV-A,Failed,20,False
+TXN-000925,USR-8994,2024-08-13,Roblox,Console,800,429,0.0,429.0,Debit Card,NCR,Completed,35,False
+TXN-000926,USR-9864,2024-06-09,Roblox,Android,1700,99,0.0,99.0,GCash,Region VII,Pending,18,False
+TXN-000927,USR-1588,2024-08-02,Valorant,Android,3650,589,0.0,589.0,Maya,Region XI,Failed,27,True
+TXN-000928,USR-2121,2024-03-18,Call of Duty Mobile,Console,80,49,0.0,49.0,Maya,Region I,Pending,17,False
+TXN-000929,USR-4846,2024-07-30,Clash of Clans,Console,10000,999,0.0,999.0,Debit Card,Region I,Pending,33,False
+TXN-000930,USR-5708,2024-12-19,Call of Duty Mobile,Android,2000,1099,0.15,934.15,GCash,Region VII,Pending,23,False
+TXN-000931,USR-4727,2024-04-14,Mobile Legends,PC,172,59,0.15,50.15,Maya,Region VII,Refunded,45,True
+TXN-000932,USR-2480,2024-07-29,Call of Duty Mobile,Console,4000,2149,0.0,2149.0,Convenience Store,Region III,Completed,34,True
+TXN-000933,USR-8110,2024-09-13,Call of Duty Mobile,Console,8000,4299,0.0,4299.0,Convenience Store,Region III,Completed,30,False
+TXN-000934,USR-2612,2024-11-09,Valorant,PC,5350,849,0.0,849.0,Debit Card,Region III,Completed,42,False
+TXN-000935,USR-2646,2024-08-29,PUBG Mobile,PC,60,79,0.05,75.05,GCash,Region XI,Pending,45,False
+TXN-000936,USR-8269,2024-02-01,Free Fire,Android,720,299,0.0,299.0,Debit Card,Region VI,Refunded,17,True
+TXN-000937,USR-3725,2024-12-27,Clash of Clans,iOS,5000,499,0.0,499.0,Credit Card,Region IV-A,Pending,33,False
+TXN-000938,USR-5906,2024-03-11,Roblox,PC,1700,99,0.0,99.0,Bank Transfer,Region VII,Completed,15,False
+TXN-000939,USR-1474,2024-09-22,Mobile Legends,Console,706,219,0.15,186.15,Credit Card,Region IV-A,Completed,40,True
+TXN-000940,USR-1753,2024-04-16,Call of Duty Mobile,Console,4000,2149,0.1,1934.1,Bank Transfer,Region VI,Completed,19,True
+TXN-000941,USR-6314,2024-10-14,Valorant,iOS,5350,849,0.15,721.65,GCash,Region III,Completed,33,False
+TXN-000942,USR-1919,2024-06-15,Call of Duty Mobile,PC,80,49,0.0,49.0,Maya,NCR,Completed,25,False
+TXN-000943,USR-5806,2024-12-05,PUBG Mobile,Android,600,99,0.05,94.05,Debit Card,Region I,Completed,15,True
+TXN-000944,USR-6873,2024-09-01,Genshin Impact,iOS,6480,6499,0.15,5524.15,Maya,Region III,Completed,13,True
+TXN-000945,USR-7141,2024-09-26,Roblox,iOS,10000,999,0.05,949.05,Maya,Region X,Pending,28,False
+TXN-000946,USR-8056,2024-07-11,Genshin Impact,PC,60,79,0.05,75.05,GCash,Region I,Completed,21,True
+TXN-000947,USR-3385,2024-06-09,Genshin Impact,PC,1980,2199,0.1,1979.1,Credit Card,Region X,Refunded,37,False
+TXN-000948,USR-5000,2024-03-29,Mobile Legends,Console,2195,649,0.05,616.55,Credit Card,Region III,Refunded,27,False
+TXN-000949,USR-9702,2024-08-23,Roblox,iOS,800,429,0.0,429.0,Credit Card,Region III,Pending,25,False
+TXN-000950,USR-7751,2024-09-29,Mobile Legends,PC,2195,649,0.0,649.0,Bank Transfer,Region VI,Pending,29,False
+TXN-000951,USR-3950,2024-06-24,PUBG Mobile,iOS,300,329,0.0,329.0,Debit Card,Region VI,Completed,43,False
+TXN-000952,USR-3785,2024-10-06,Genshin Impact,Console,60,79,0.0,79.0,GCash,Region X,Completed,22,False
+TXN-000953,USR-3868,2024-06-30,PUBG Mobile,Android,60,79,0.15,67.15,GCash,Region I,Completed,44,True
+TXN-000954,USR-2293,2024-12-12,Call of Duty Mobile,Console,80,49,0.15,41.65,Debit Card,Region X,Completed,24,False
+TXN-000955,USR-7267,2024-12-14,Genshin Impact,Android,3280,3299,0.0,3299.0,Debit Card,Region XI,Failed,44,False
+TXN-000956,USR-4945,2024-11-25,Roblox,iOS,10000,999,0.05,949.05,Maya,Region VII,Completed,31,False
+TXN-000957,USR-9153,2024-12-20,Free Fire,Android,70,29,0.0,29.0,GCash,Region VII,Pending,21,False
+TXN-000958,USR-3344,2024-05-15,Free Fire,Console,2180,899,0.1,809.1,Credit Card,Region VI,Pending,25,True
+TXN-000959,USR-4804,2024-11-08,Free Fire,Console,140,59,0.1,53.1,Maya,Region VII,Pending,18,False
+TXN-000960,USR-8555,2024-09-04,Free Fire,PC,2180,899,0.0,899.0,Bank Transfer,Region III,Failed,26,False
+TXN-000961,USR-5161,2024-04-08,Roblox,Android,400,219,0.0,219.0,GCash,Region VII,Pending,13,False
+TXN-000962,USR-8529,2024-05-06,PUBG Mobile,Console,6000,999,0.0,999.0,Debit Card,NCR,Pending,40,False
+TXN-000963,USR-5183,2024-05-22,Valorant,PC,5350,849,0.15,721.65,Debit Card,Region VII,Pending,17,False
+TXN-000964,USR-1153,2024-10-12,PUBG Mobile,PC,600,99,0.05,94.05,GCash,Region I,Pending,44,True
+TXN-000965,USR-8622,2024-06-01,Clash of Clans,PC,2500,249,0.05,236.55,Bank Transfer,Region I,Completed,26,False
+TXN-000966,USR-5712,2024-04-25,Roblox,PC,1700,99,0.05,94.05,Maya,Region IV-A,Completed,24,False
+TXN-000967,USR-9955,2024-06-01,Clash of Clans,iOS,5000,499,0.05,474.05,Debit Card,Region X,Completed,15,False
+TXN-000968,USR-3588,2024-05-27,Call of Duty Mobile,PC,8000,4299,0.1,3869.1,GCash,Region XI,Completed,39,True
+TXN-000969,USR-2210,2024-12-26,Clash of Clans,Console,10000,999,0.15,849.15,Debit Card,NCR,Completed,29,False
+TXN-000970,USR-8237,2024-04-16,Clash of Clans,Android,5000,499,0.0,499.0,Convenience Store,NCR,Completed,37,False
+TXN-000971,USR-6661,2024-12-19,Free Fire,iOS,140,59,0.0,59.0,Bank Transfer,Region VII,Refunded,28,False
+TXN-000972,USR-5901,2024-12-26,Free Fire,iOS,140,59,0.1,53.1,Convenience Store,Region IV-A,Completed,35,True
+TXN-000973,USR-7951,2024-09-07,Genshin Impact,PC,300,329,0.0,329.0,Credit Card,Region XI,Completed,43,False
+TXN-000974,USR-5097,2024-06-11,Valorant,iOS,475,79,0.1,71.1,Maya,Region X,Completed,24,False
+TXN-000975,USR-8484,2024-09-02,Genshin Impact,Android,60,79,0.05,75.05,Maya,NCR,Completed,32,False
+TXN-000976,USR-5949,2024-06-27,Roblox,Android,400,219,0.05,208.05,Bank Transfer,Region I,Failed,27,False
+TXN-000977,USR-4263,2024-10-13,Valorant,PC,2050,329,0.0,329.0,Convenience Store,Region XI,Pending,31,False
+TXN-000978,USR-7302,2024-05-20,Genshin Impact,Console,3280,3299,0.1,2969.1,Maya,Region VI,Completed,44,False
+TXN-000979,USR-8916,2024-05-27,Roblox,PC,1700,99,0.0,99.0,Convenience Store,Region VI,Pending,44,False
+TXN-000980,USR-2747,2024-03-03,Free Fire,PC,2180,899,0.0,899.0,Credit Card,Region IV-A,Completed,38,False
+TXN-000981,USR-4886,2024-10-20,Clash of Clans,PC,20000,1999,0.15,1699.15,Credit Card,Region XI,Refunded,35,True
+TXN-000982,USR-7248,2024-12-12,PUBG Mobile,PC,600,99,0.0,99.0,Maya,Region XI,Completed,43,True
+TXN-000983,USR-6881,2024-10-05,PUBG Mobile,iOS,600,99,0.05,94.05,Maya,Region XI,Completed,31,True
+TXN-000984,USR-5847,2024-07-13,Clash of Clans,Console,10000,999,0.0,999.0,Convenience Store,Region III,Completed,19,False
+TXN-000985,USR-5837,2024-07-21,Roblox,Android,4500,99,0.0,99.0,Convenience Store,Region I,Completed,27,False
+TXN-000986,USR-1359,2024-06-25,Free Fire,Console,140,59,0.1,53.1,Maya,Region I,Pending,20,True
+TXN-000987,USR-7484,2024-03-15,Mobile Legends,iOS,172,59,0.0,59.0,Maya,Region I,Failed,31,False
+TXN-000988,USR-5497,2024-05-28,Mobile Legends,iOS,706,219,0.1,197.1,Convenience Store,Region I,Completed,39,True
+TXN-000989,USR-1132,2024-01-22,Roblox,Android,800,429,0.05,407.55,GCash,Region XI,Pending,41,False
+TXN-000990,USR-1803,2024-05-27,Mobile Legends,Android,2195,649,0.0,649.0,Bank Transfer,Region XI,Failed,33,False
+TXN-000991,USR-9138,2024-12-31,Call of Duty Mobile,PC,800,429,0.1,386.1,Maya,Region XI,Completed,28,False
+TXN-000992,USR-5689,2024-02-10,Genshin Impact,PC,980,1099,0.15,934.15,Credit Card,Region X,Completed,40,False
+TXN-000993,USR-4770,2024-06-26,Roblox,PC,800,429,0.1,386.1,Maya,Region XI,Refunded,20,True
+TXN-000994,USR-6772,2024-08-14,PUBG Mobile,iOS,60,79,0.0,79.0,Debit Card,NCR,Completed,24,True
+TXN-000995,USR-4588,2024-12-01,Genshin Impact,Android,3280,3299,0.05,3134.05,Debit Card,Region VII,Pending,42,False
+TXN-000996,USR-4115,2024-05-11,Free Fire,PC,2180,899,0.0,899.0,GCash,Region X,Refunded,33,True
+TXN-000997,USR-5106,2024-09-02,PUBG Mobile,iOS,6000,999,0.0,999.0,Credit Card,Region XI,Completed,20,False
+TXN-000998,USR-3240,2024-04-19,PUBG Mobile,PC,6000,999,0.0,999.0,Bank Transfer,Region IV-A,Completed,35,True
+TXN-000999,USR-2591,2024-04-13,Mobile Legends,Console,172,59,0.0,59.0,Bank Transfer,Region IV-A,Completed,38,False
+TXN-001000,USR-1645,2024-10-02,Free Fire,iOS,70,29,0.05,27.55,Credit Card,Region X,Completed,21,False
+TXN-001001,USR-6061,2024-05-18,Valorant,iOS,1000,159,0.0,159.0,Maya,Region IV-A,Completed,43,False
+TXN-001002,USR-8222,2024-10-14,Free Fire,iOS,2180,899,0.0,899.0,Credit Card,Region III,Completed,44,True
+TXN-001003,USR-1546,2024-12-22,Mobile Legends,iOS,2195,649,0.0,649.0,Credit Card,Region I,Failed,39,False
+TXN-001004,USR-6977,2024-05-19,Roblox,Android,80,49,0.0,49.0,Debit Card,Region XI,Pending,28,False
+TXN-001005,USR-3153,2024-03-11,Genshin Impact,iOS,1980,2199,0.0,2199.0,GCash,Region IV-A,Pending,14,False
+TXN-001006,USR-2476,2024-02-25,Mobile Legends,Console,257,79,0.15,67.15,Debit Card,Region VI,Pending,31,True
+TXN-001007,USR-5835,2024-11-11,Valorant,PC,1000,159,0.0,159.0,GCash,Region IV-A,Completed,30,False
+TXN-001008,USR-6352,2024-10-27,Valorant,Console,1000,159,0.0,159.0,Bank Transfer,Region I,Completed,45,False
+TXN-001009,USR-7807,2024-05-02,Roblox,Console,10000,999,0.0,999.0,Credit Card,Region XI,Completed,26,False
+TXN-001010,USR-3877,2024-05-04,Genshin Impact,iOS,300,329,0.0,329.0,Credit Card,Region XI,Refunded,39,False
+TXN-001011,USR-4289,2024-01-26,Genshin Impact,iOS,60,79,0.0,79.0,Debit Card,Region I,Completed,16,False
+TXN-001012,USR-3165,2024-12-08,Clash of Clans,iOS,2500,249,0.0,249.0,Convenience Store,Region IV-A,Refunded,33,False
+TXN-001013,USR-9837,2024-09-28,Valorant,Console,1000,159,0.0,159.0,Convenience Store,Region I,Refunded,29,False
+TXN-001014,USR-6994,2024-04-25,Call of Duty Mobile,Android,8000,4299,0.15,3654.15,Convenience Store,NCR,Completed,33,False
+TXN-001015,USR-9697,2024-11-22,Valorant,PC,3650,589,0.0,589.0,Convenience Store,Region VII,Refunded,39,False
+TXN-001016,USR-9221,2024-04-29,Call of Duty Mobile,Console,8000,4299,0.15,3654.15,GCash,Region III,Refunded,38,False
+TXN-001017,USR-5465,2024-01-27,Genshin Impact,iOS,6480,6499,0.0,6499.0,Debit Card,NCR,Refunded,41,False
+TXN-001018,USR-3695,2024-02-21,Valorant,iOS,3650,589,0.0,589.0,Credit Card,Region VI,Completed,40,False
+TXN-001019,USR-5210,2024-07-30,Roblox,PC,4500,99,0.05,94.05,Bank Transfer,Region IV-A,Pending,38,True
+TXN-001020,USR-8894,2024-06-18,Clash of Clans,PC,20000,1999,0.1,1799.1,Convenience Store,Region XI,Refunded,29,True
+TXN-001021,USR-5835,2024-08-29,Roblox,iOS,800,429,0.0,429.0,GCash,Region IV-A,Completed,16,True
+TXN-001022,USR-6549,2024-02-21,Genshin Impact,iOS,3280,3299,0.0,3299.0,Bank Transfer,Region IV-A,Completed,30,False
+TXN-001023,USR-2886,2024-12-14,Valorant,iOS,5350,849,0.1,764.1,GCash,Region I,Completed,44,False
+TXN-001024,USR-8673,2024-03-11,PUBG Mobile,PC,600,99,0.0,99.0,Maya,Region XI,Refunded,27,True
+TXN-001025,USR-2233,2024-01-03,Call of Duty Mobile,iOS,4000,2149,0.05,2041.55,Maya,Region X,Completed,34,True
+TXN-001026,USR-3306,2024-10-08,Valorant,PC,2050,329,0.0,329.0,Credit Card,Region I,Refunded,15,False
+TXN-001027,USR-4696,2024-03-21,Genshin Impact,Android,1980,2199,0.1,1979.1,Credit Card,Region I,Completed,32,False
+TXN-001028,USR-7511,2024-07-27,Free Fire,iOS,355,149,0.0,149.0,Credit Card,Region IV-A,Failed,41,False
+TXN-001029,USR-6992,2024-11-30,Mobile Legends,Android,172,59,0.1,53.1,GCash,Region III,Completed,39,False
+TXN-001030,USR-2479,2024-08-31,Valorant,PC,475,79,0.0,79.0,Convenience Store,Region VI,Completed,27,False
+TXN-001031,USR-7464,2024-09-01,Roblox,Android,1700,99,0.0,99.0,Credit Card,Region III,Completed,23,False
+TXN-001032,USR-1228,2024-11-29,PUBG Mobile,PC,60,79,0.1,71.1,Maya,Region III,Completed,26,False
+TXN-001033,USR-5332,2024-04-12,PUBG Mobile,Console,1500,249,0.0,249.0,Maya,Region XI,Completed,20,True
+TXN-001034,USR-9791,2024-05-27,Roblox,Android,400,219,0.15,186.15,Bank Transfer,NCR,Failed,34,False
+TXN-001035,USR-3024,2024-06-13,Free Fire,PC,70,29,0.1,26.1,Credit Card,Region X,Refunded,21,False
+TXN-001036,USR-8451,2024-05-26,Genshin Impact,Android,6480,6499,0.15,5524.15,Bank Transfer,Region X,Completed,14,False
+TXN-001037,USR-7038,2024-11-26,PUBG Mobile,Android,300,329,0.0,329.0,Maya,Region XI,Completed,14,False
+TXN-001038,USR-5295,2024-01-31,Roblox,iOS,10000,999,0.1,899.1,Credit Card,Region VI,Completed,37,False
+TXN-001039,USR-7242,2024-02-15,Valorant,Android,1000,159,0.15,135.15,Credit Card,Region VI,Completed,18,False
+TXN-001040,USR-7086,2024-11-29,Mobile Legends,Console,706,219,0.05,208.05,Bank Transfer,Region VI,Refunded,34,False
+TXN-001041,USR-2775,2024-10-20,Call of Duty Mobile,Console,4000,2149,0.15,1826.65,Maya,Region VII,Failed,35,False
+TXN-001042,USR-4830,2024-04-28,Genshin Impact,iOS,300,329,0.05,312.55,Convenience Store,Region VII,Completed,17,True
+TXN-001043,USR-8724,2024-09-30,Mobile Legends,Console,172,59,0.0,59.0,Bank Transfer,Region I,Completed,16,False
+TXN-001044,USR-1410,2024-01-20,Genshin Impact,Android,1980,2199,0.0,2199.0,Debit Card,Region I,Refunded,26,False
+TXN-001045,USR-6374,2024-03-30,Genshin Impact,Android,6480,6499,0.0,6499.0,Credit Card,Region III,Completed,36,True
+TXN-001046,USR-4626,2024-08-01,Valorant,Console,2050,329,0.0,329.0,GCash,Region XI,Refunded,25,True
+TXN-001047,USR-2035,2024-03-31,Clash of Clans,iOS,20000,1999,0.0,1999.0,Convenience Store,Region VI,Failed,23,False
+TXN-001048,USR-8606,2024-01-19,PUBG Mobile,Android,1500,249,0.05,236.55,Credit Card,NCR,Completed,38,False
+TXN-001049,USR-5951,2024-07-22,Valorant,Console,1000,159,0.05,151.05,Bank Transfer,Region IV-A,Pending,27,False
+TXN-001050,USR-7689,2024-09-10,Valorant,Console,3650,589,0.0,589.0,Debit Card,Region VI,Failed,31,False
+TXN-001051,USR-2911,2024-04-05,Genshin Impact,Console,300,329,0.0,329.0,Bank Transfer,NCR,Completed,23,False
+TXN-001052,USR-3290,2024-05-28,Mobile Legends,iOS,86,29,0.05,27.55,Debit Card,Region VII,Completed,36,True
+TXN-001053,USR-1742,2024-01-20,Free Fire,iOS,355,149,0.0,149.0,Credit Card,Region VII,Completed,34,True
+TXN-001054,USR-1609,2024-01-05,Valorant,Console,475,79,0.0,79.0,Maya,Region VII,Completed,39,True
+TXN-001055,USR-5986,2024-06-01,Genshin Impact,Console,60,79,0.05,75.05,GCash,Region X,Completed,26,False
+TXN-001056,USR-9071,2024-10-17,PUBG Mobile,PC,600,99,0.0,99.0,Maya,Region X,Completed,28,False
+TXN-001057,USR-2902,2024-11-04,Valorant,iOS,475,79,0.1,71.1,Credit Card,Region III,Completed,13,True
+TXN-001058,USR-2592,2024-02-24,Mobile Legends,Android,2195,649,0.0,649.0,GCash,Region I,Completed,15,False
+TXN-001059,USR-4846,2024-06-20,Call of Duty Mobile,Console,80,49,0.1,44.1,Credit Card,Region VII,Pending,14,True
+TXN-001060,USR-9807,2024-05-25,Call of Duty Mobile,PC,400,219,0.05,208.05,GCash,Region IV-A,Completed,19,False
+TXN-001061,USR-3222,2024-08-20,Free Fire,iOS,355,149,0.0,149.0,Bank Transfer,Region XI,Failed,45,False
+TXN-001062,USR-7367,2024-11-24,Call of Duty Mobile,Console,2000,1099,0.1,989.1,Credit Card,Region VII,Refunded,38,False
+TXN-001063,USR-8432,2024-10-05,Clash of Clans,Android,1200,119,0.0,119.0,Credit Card,Region IV-A,Pending,44,False
+TXN-001064,USR-7078,2024-09-25,Genshin Impact,PC,6480,6499,0.0,6499.0,Bank Transfer,Region VI,Completed,15,False
+TXN-001065,USR-9850,2024-09-09,Call of Duty Mobile,iOS,4000,2149,0.0,2149.0,Debit Card,Region VII,Completed,23,False
+TXN-001066,USR-7866,2024-03-09,PUBG Mobile,Console,600,99,0.15,84.15,Credit Card,Region IV-A,Completed,31,False
+TXN-001067,USR-3531,2024-09-15,PUBG Mobile,Android,60,79,0.1,71.1,GCash,Region XI,Completed,32,False
+TXN-001068,USR-7797,2024-08-27,Roblox,iOS,80,49,0.0,49.0,Convenience Store,Region X,Completed,14,False
+TXN-001069,USR-2622,2024-05-19,PUBG Mobile,Console,300,329,0.05,312.55,GCash,NCR,Completed,27,True
+TXN-001070,USR-9017,2024-04-08,Free Fire,Console,140,59,0.0,59.0,Credit Card,Region XI,Completed,28,False
+TXN-001071,USR-7686,2024-02-27,Call of Duty Mobile,iOS,800,429,0.0,429.0,Maya,Region IV-A,Pending,15,False
+TXN-001072,USR-5583,2024-06-18,PUBG Mobile,Android,300,329,0.05,312.55,Maya,Region VI,Refunded,30,True
+TXN-001073,USR-1536,2024-03-24,Mobile Legends,PC,172,59,0.0,59.0,Bank Transfer,Region XI,Completed,20,False
+TXN-001074,USR-7070,2024-08-22,Mobile Legends,iOS,257,79,0.1,71.1,Convenience Store,Region I,Pending,37,False
+TXN-001075,USR-4559,2024-11-27,Genshin Impact,Android,6480,6499,0.1,5849.1,Convenience Store,Region IV-A,Completed,38,False
+TXN-001076,USR-8264,2024-05-11,Mobile Legends,PC,172,59,0.0,59.0,Debit Card,Region IV-A,Completed,21,False
+TXN-001077,USR-8285,2024-04-05,Genshin Impact,iOS,980,1099,0.0,1099.0,Debit Card,Region VI,Failed,30,False
+TXN-001078,USR-4868,2024-01-08,Clash of Clans,Android,10000,999,0.15,849.15,Maya,Region IV-A,Completed,18,False
+TXN-001079,USR-6942,2024-06-21,Free Fire,iOS,140,59,0.0,59.0,Bank Transfer,Region XI,Completed,17,False
+TXN-001080,USR-2627,2024-05-31,Mobile Legends,Console,172,59,0.0,59.0,GCash,Region VII,Completed,17,False
+TXN-001081,USR-7018,2024-10-17,Clash of Clans,Android,1200,119,0.05,113.05,Convenience Store,Region I,Failed,45,True
+TXN-001082,USR-9920,2024-12-11,Clash of Clans,iOS,500,49,0.0,49.0,Maya,Region III,Completed,39,False
+TXN-001083,USR-6876,2024-04-08,Genshin Impact,iOS,300,329,0.05,312.55,Bank Transfer,Region I,Completed,14,False
+TXN-001084,USR-1992,2024-03-30,Clash of Clans,Console,2500,249,0.15,211.65,Maya,Region VI,Completed,13,True
+TXN-001085,USR-7523,2024-11-08,Clash of Clans,iOS,500,49,0.0,49.0,Credit Card,Region XI,Completed,22,False
+TXN-001086,USR-5520,2024-11-23,Valorant,Android,475,79,0.0,79.0,GCash,Region I,Completed,19,False
+TXN-001087,USR-4109,2024-07-26,Call of Duty Mobile,iOS,8000,4299,0.0,4299.0,Maya,Region X,Refunded,38,True
+TXN-001088,USR-3001,2024-08-06,Valorant,iOS,1000,159,0.0,159.0,Maya,Region IV-A,Refunded,25,False
+TXN-001089,USR-8450,2024-09-20,Roblox,Console,1700,99,0.05,94.05,Bank Transfer,NCR,Refunded,32,True
+TXN-001090,USR-2501,2024-06-16,Call of Duty Mobile,iOS,8000,4299,0.0,4299.0,GCash,NCR,Completed,33,False
+TXN-001091,USR-4475,2024-02-14,Mobile Legends,iOS,86,29,0.1,26.1,Credit Card,NCR,Completed,40,True
+TXN-001092,USR-1349,2024-07-24,Genshin Impact,iOS,980,1099,0.0,1099.0,Bank Transfer,Region VII,Refunded,45,False
+TXN-001093,USR-1828,2024-12-08,Clash of Clans,PC,1200,119,0.05,113.05,GCash,Region XI,Refunded,14,True
+TXN-001094,USR-6464,2024-02-18,Call of Duty Mobile,Console,800,429,0.1,386.1,Maya,Region I,Failed,32,True
+TXN-001095,USR-4990,2024-04-04,Roblox,PC,1700,99,0.0,99.0,GCash,Region IV-A,Failed,30,True
+TXN-001096,USR-3063,2024-03-12,Clash of Clans,Console,1200,119,0.05,113.05,Credit Card,Region I,Completed,42,False
+TXN-001097,USR-4362,2024-09-01,Roblox,PC,800,429,0.0,429.0,Convenience Store,Region IV-A,Completed,25,False
+TXN-001098,USR-2124,2024-06-14,Valorant,Console,2050,329,0.15,279.65,Credit Card,NCR,Failed,19,False
+TXN-001099,USR-4394,2024-05-07,Genshin Impact,PC,6480,6499,0.05,6174.05,Debit Card,Region XI,Completed,29,True
+TXN-001100,USR-4538,2024-01-04,Mobile Legends,Console,172,59,0.05,56.05,Maya,NCR,Completed,43,False
+TXN-001101,USR-4817,2024-05-13,Call of Duty Mobile,Android,4000,2149,0.15,1826.65,Debit Card,Region XI,Failed,37,True
+TXN-001102,USR-6383,2024-07-15,Roblox,Console,4500,99,0.0,99.0,Maya,Region X,Failed,31,False
+TXN-001103,USR-3417,2024-04-30,Call of Duty Mobile,PC,2000,1099,0.0,1099.0,GCash,Region III,Completed,40,False
+TXN-001104,USR-1046,2024-08-16,Mobile Legends,iOS,5000,499,0.1,449.1,Debit Card,Region XI,Pending,18,False
+TXN-001105,USR-5542,2024-05-16,Mobile Legends,Android,86,29,0.0,29.0,Credit Card,NCR,Pending,27,False
+TXN-001106,USR-3370,2024-06-17,Mobile Legends,iOS,86,29,0.0,29.0,Bank Transfer,Region X,Refunded,39,False
+TXN-001107,USR-3129,2024-06-03,PUBG Mobile,Android,300,329,0.0,329.0,Bank Transfer,NCR,Completed,30,True
+TXN-001108,USR-9850,2024-10-25,Valorant,Console,1000,159,0.0,159.0,Bank Transfer,Region XI,Completed,43,False
+TXN-001109,USR-5106,2024-10-20,Call of Duty Mobile,PC,400,219,0.0,219.0,Convenience Store,Region VII,Completed,31,False
+TXN-001110,USR-3858,2024-01-06,Mobile Legends,PC,172,59,0.0,59.0,GCash,Region VI,Pending,45,True
+TXN-001111,USR-2801,2024-05-13,Free Fire,iOS,2180,899,0.0,899.0,Bank Transfer,Region I,Failed,28,False
+TXN-001112,USR-1422,2024-11-30,Valorant,iOS,3650,589,0.0,589.0,Convenience Store,Region VI,Completed,37,True
+TXN-001113,USR-3159,2024-07-03,Clash of Clans,iOS,20000,1999,0.15,1699.15,Maya,Region III,Completed,14,False
+TXN-001114,USR-1243,2024-12-20,Call of Duty Mobile,Console,800,429,0.15,364.65,Convenience Store,NCR,Refunded,44,False
+TXN-001115,USR-6869,2024-04-30,Mobile Legends,Android,257,79,0.05,75.05,Convenience Store,Region III,Failed,38,True
+TXN-001116,USR-4898,2024-02-01,PUBG Mobile,Android,3000,499,0.0,499.0,Debit Card,Region IV-A,Completed,36,False
+TXN-001117,USR-6304,2024-12-07,Call of Duty Mobile,Android,2000,1099,0.0,1099.0,Debit Card,Region I,Completed,19,False
+TXN-001118,USR-1258,2024-03-01,Clash of Clans,Android,20000,1999,0.0,1999.0,GCash,NCR,Completed,41,True
+TXN-001119,USR-3854,2024-08-26,Genshin Impact,iOS,300,329,0.0,329.0,Maya,Region VII,Refunded,27,False
+TXN-001120,USR-5347,2024-06-06,Valorant,Console,475,79,0.15,67.15,Maya,Region X,Pending,14,False
+TXN-001121,USR-1858,2024-03-22,Call of Duty Mobile,Android,4000,2149,0.0,2149.0,Convenience Store,Region VI,Refunded,38,True
+TXN-001122,USR-3076,2024-07-26,Genshin Impact,PC,3280,3299,0.1,2969.1,Credit Card,Region I,Pending,27,False
+TXN-001123,USR-7897,2024-12-17,Call of Duty Mobile,iOS,400,219,0.0,219.0,GCash,Region I,Failed,41,False
+TXN-001124,USR-9619,2024-09-14,Free Fire,iOS,2180,899,0.15,764.15,Maya,Region VI,Completed,36,False
+TXN-001125,USR-2862,2024-12-26,Mobile Legends,PC,257,79,0.0,79.0,Credit Card,Region IV-A,Completed,43,False
+TXN-001126,USR-2041,2024-06-08,Call of Duty Mobile,Console,400,219,0.0,219.0,Credit Card,Region VI,Failed,19,False
+TXN-001127,USR-8802,2024-12-19,Genshin Impact,iOS,980,1099,0.0,1099.0,Debit Card,Region IV-A,Completed,32,True
+TXN-001128,USR-8344,2024-03-01,PUBG Mobile,iOS,300,329,0.0,329.0,Bank Transfer,NCR,Completed,34,True
+TXN-001129,USR-6931,2024-11-23,Roblox,iOS,80,49,0.0,49.0,GCash,Region VII,Completed,22,False
+TXN-001130,USR-9408,2024-05-31,Free Fire,PC,5600,2299,0.0,2299.0,Maya,Region X,Failed,18,False
+TXN-001131,USR-2786,2024-07-07,Valorant,PC,2050,329,0.0,329.0,Convenience Store,Region IV-A,Pending,19,False
+TXN-001132,USR-8405,2024-11-10,Mobile Legends,PC,172,59,0.0,59.0,Convenience Store,Region VI,Refunded,23,True
+TXN-001133,USR-9254,2024-04-23,Valorant,PC,5350,849,0.0,849.0,Bank Transfer,Region III,Completed,26,True
+TXN-001134,USR-4629,2024-04-22,PUBG Mobile,PC,3000,499,0.15,424.15,Bank Transfer,NCR,Completed,44,False
+TXN-001135,USR-1710,2024-03-09,Call of Duty Mobile,Console,2000,1099,0.1,989.1,Debit Card,Region X,Pending,28,False
+TXN-001136,USR-9543,2024-09-01,PUBG Mobile,iOS,300,329,0.05,312.55,Credit Card,Region III,Completed,18,True
+TXN-001137,USR-5941,2024-03-19,Free Fire,iOS,5600,2299,0.0,2299.0,GCash,Region VII,Pending,22,False
+TXN-001138,USR-8504,2024-08-20,Mobile Legends,PC,86,29,0.15,24.65,Credit Card,Region I,Completed,38,False
+TXN-001139,USR-1510,2024-11-06,Call of Duty Mobile,Console,2000,1099,0.0,1099.0,Maya,NCR,Pending,43,True
+TXN-001140,USR-1996,2024-07-10,Roblox,iOS,10000,999,0.0,999.0,Credit Card,Region XI,Completed,27,True
+TXN-001141,USR-8847,2024-07-31,Clash of Clans,Android,10000,999,0.1,899.1,Credit Card,Region VII,Refunded,16,False
+TXN-001142,USR-7580,2024-12-25,Valorant,PC,475,79,0.05,75.05,Maya,Region XI,Completed,44,False
+TXN-001143,USR-7984,2024-10-08,Clash of Clans,iOS,1200,119,0.0,119.0,Debit Card,NCR,Failed,29,False
+TXN-001144,USR-2768,2024-08-29,Roblox,Console,4500,99,0.0,99.0,GCash,Region VII,Failed,39,True
+TXN-001145,USR-9032,2024-10-02,Free Fire,Console,720,299,0.0,299.0,Credit Card,Region IV-A,Completed,32,True
+TXN-001146,USR-8267,2024-12-06,Genshin Impact,PC,6480,6499,0.0,6499.0,Credit Card,NCR,Completed,34,False
+TXN-001147,USR-2204,2024-04-21,Call of Duty Mobile,Console,4000,2149,0.1,1934.1,Maya,NCR,Failed,22,False
+TXN-001148,USR-2323,2024-05-06,PUBG Mobile,iOS,600,99,0.05,94.05,Debit Card,Region I,Failed,15,False
+TXN-001149,USR-6277,2024-12-14,Mobile Legends,PC,706,219,0.15,186.15,GCash,Region VI,Completed,33,False
+TXN-001150,USR-3430,2024-11-01,Roblox,iOS,4500,99,0.05,94.05,Debit Card,NCR,Failed,39,True
+TXN-001151,USR-2076,2024-02-11,Roblox,Console,1700,99,0.15,84.15,Bank Transfer,Region VII,Completed,13,False
+TXN-001152,USR-3067,2024-09-26,Roblox,Android,400,219,0.0,219.0,Convenience Store,Region I,Completed,30,True
+TXN-001153,USR-5505,2024-08-16,Clash of Clans,iOS,2500,249,0.1,224.1,Debit Card,NCR,Failed,26,False
+TXN-001154,USR-9984,2024-09-27,Free Fire,iOS,5600,2299,0.1,2069.1,Convenience Store,NCR,Failed,44,True
+TXN-001155,USR-6327,2024-12-26,Clash of Clans,PC,2500,249,0.0,249.0,Bank Transfer,Region VII,Completed,44,True
+TXN-001156,USR-7240,2024-07-04,Call of Duty Mobile,PC,4000,2149,0.1,1934.1,Debit Card,Region III,Pending,33,False
+TXN-001157,USR-9692,2024-02-09,Clash of Clans,PC,20000,1999,0.05,1899.05,Debit Card,Region IV-A,Failed,28,False
+TXN-001158,USR-5831,2024-10-15,Free Fire,iOS,720,299,0.15,254.15,GCash,Region VII,Failed,33,True
+TXN-001159,USR-8433,2024-02-27,Free Fire,Console,5600,2299,0.05,2184.05,Credit Card,NCR,Refunded,42,True
+TXN-001160,USR-9282,2024-02-01,Free Fire,Console,720,299,0.0,299.0,GCash,Region I,Completed,43,True
+TXN-001161,USR-8048,2024-10-07,Mobile Legends,Console,706,219,0.0,219.0,Convenience Store,Region VI,Pending,45,True
+TXN-001162,USR-2624,2024-09-15,Mobile Legends,PC,257,79,0.15,67.15,Maya,Region VII,Completed,18,False
+TXN-001163,USR-2874,2024-04-13,Valorant,PC,5350,849,0.05,806.55,Bank Transfer,Region VII,Completed,19,False
+TXN-001164,USR-4522,2024-10-20,Free Fire,iOS,720,299,0.0,299.0,Convenience Store,Region I,Completed,40,False
+TXN-001165,USR-8046,2024-10-01,PUBG Mobile,Android,6000,999,0.0,999.0,Maya,Region VI,Completed,17,False
+TXN-001166,USR-8398,2024-03-17,Free Fire,Console,2180,899,0.0,899.0,Maya,NCR,Failed,37,True
+TXN-001167,USR-4743,2024-03-25,Roblox,Android,10000,999,0.0,999.0,Credit Card,Region III,Completed,21,False
+TXN-001168,USR-7779,2024-06-16,Genshin Impact,Android,60,79,0.15,67.15,Debit Card,Region VII,Failed,13,True
+TXN-001169,USR-6553,2024-09-23,Valorant,iOS,1000,159,0.0,159.0,Debit Card,Region I,Pending,23,False
+TXN-001170,USR-8430,2024-08-14,PUBG Mobile,PC,300,329,0.0,329.0,Bank Transfer,Region VI,Completed,20,False
+TXN-001171,USR-7532,2024-02-29,Mobile Legends,PC,172,59,0.1,53.1,Debit Card,NCR,Completed,23,True
+TXN-001172,USR-7815,2024-12-14,Roblox,Android,1700,99,0.0,99.0,Debit Card,Region XI,Pending,25,True
+TXN-001173,USR-2557,2024-04-15,Roblox,iOS,400,219,0.15,186.15,Credit Card,Region X,Completed,41,False
+TXN-001174,USR-6120,2024-10-25,PUBG Mobile,Android,1500,249,0.15,211.65,Credit Card,Region IV-A,Pending,20,True
+TXN-001175,USR-7992,2024-09-07,Roblox,Console,400,219,0.15,186.15,Convenience Store,Region IV-A,Pending,15,False
+TXN-001176,USR-6120,2024-02-16,Clash of Clans,iOS,2500,249,0.0,249.0,Convenience Store,NCR,Completed,40,True
+TXN-001177,USR-5176,2024-09-18,Mobile Legends,Android,706,219,0.15,186.15,Credit Card,Region X,Completed,44,False
+TXN-001178,USR-7132,2024-08-16,Valorant,Console,3650,589,0.0,589.0,Debit Card,Region I,Failed,23,True
+TXN-001179,USR-3500,2024-01-29,Roblox,PC,4500,99,0.0,99.0,Convenience Store,Region IV-A,Failed,44,True
+TXN-001180,USR-8770,2024-08-20,PUBG Mobile,Console,300,329,0.05,312.55,GCash,Region VI,Pending,21,False
+TXN-001181,USR-2099,2024-03-08,Mobile Legends,Android,257,79,0.0,79.0,Convenience Store,Region IV-A,Completed,39,False
+TXN-001182,USR-2494,2024-09-19,Free Fire,PC,355,149,0.0,149.0,Credit Card,Region VI,Pending,38,True
+TXN-001183,USR-2398,2024-07-31,Roblox,Android,4500,99,0.0,99.0,Convenience Store,Region VI,Pending,13,False
+TXN-001184,USR-2527,2024-08-21,Roblox,Console,80,49,0.15,41.65,Bank Transfer,Region IV-A,Completed,31,False
+TXN-001185,USR-8075,2024-10-15,Clash of Clans,iOS,1200,119,0.0,119.0,GCash,Region III,Completed,20,False
+TXN-001186,USR-2582,2024-01-30,Mobile Legends,Android,86,29,0.05,27.55,Credit Card,Region XI,Pending,40,False
+TXN-001187,USR-7105,2024-10-13,Mobile Legends,PC,257,79,0.05,75.05,Convenience Store,Region X,Completed,31,True
+TXN-001188,USR-3131,2024-08-24,PUBG Mobile,iOS,1500,249,0.0,249.0,Maya,Region I,Pending,30,False
+TXN-001189,USR-1982,2024-12-10,PUBG Mobile,Android,3000,499,0.05,474.05,Convenience Store,Region IV-A,Failed,33,False
+TXN-001190,USR-6400,2024-06-06,PUBG Mobile,PC,600,99,0.0,99.0,Convenience Store,Region VII,Completed,36,True
+TXN-001191,USR-3002,2024-01-12,Clash of Clans,Android,1200,119,0.0,119.0,Credit Card,NCR,Completed,23,False
+TXN-001192,USR-7730,2024-07-21,Clash of Clans,Android,10000,999,0.0,999.0,Convenience Store,Region I,Refunded,22,False
+TXN-001193,USR-6793,2024-05-10,Genshin Impact,iOS,60,79,0.1,71.1,Credit Card,Region VII,Completed,31,False
+TXN-001194,USR-7929,2024-01-02,Valorant,Console,3650,589,0.1,530.1,Bank Transfer,Region X,Completed,26,True
+TXN-001195,USR-1842,2024-04-21,Roblox,Console,4500,99,0.1,89.1,Convenience Store,Region VII,Completed,36,False
+TXN-001196,USR-5712,2024-10-23,Call of Duty Mobile,iOS,4000,2149,0.0,2149.0,Maya,Region III,Failed,29,False
+TXN-001197,USR-6119,2024-02-07,Free Fire,Console,355,149,0.0,149.0,GCash,NCR,Pending,43,False
+TXN-001198,USR-6761,2024-01-24,Call of Duty Mobile,Console,2000,1099,0.15,934.15,Bank Transfer,NCR,Pending,42,False
+TXN-001199,USR-2697,2024-08-04,Roblox,PC,1700,99,0.05,94.05,Maya,Region X,Failed,26,True
+TXN-001200,USR-9313,2024-06-25,Valorant,Android,3650,589,0.15,500.65,Convenience Store,Region III,Refunded,34,False
